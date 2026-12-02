@@ -289,9 +289,14 @@ class ProvidersResource(SyncAPIResource):
         extra_body: Body | None = None,
         timeout: float | httpx.Timeout | None | NotGiven = not_given,
     ) -> None:
-        """
-        Deletes a provider configuration, which fails while routing strategies or
-        templates still reference it. Update those references first.
+        """Deletes a provider configuration.
+
+        A template that uses the provider directly
+        blocks the delete with a 409. Routing strategies that name the provider block it
+        only in a production environment. In any other environment the delete goes ahead
+        and updates those strategies: the provider is removed from each one, and a
+        strategy left with no providers is unlinked from every template that uses it and
+        then archived. To keep a strategy, change it before deleting the provider.
 
         Args:
           extra_headers: Send extra headers
@@ -617,9 +622,14 @@ class AsyncProvidersResource(AsyncAPIResource):
         extra_body: Body | None = None,
         timeout: float | httpx.Timeout | None | NotGiven = not_given,
     ) -> None:
-        """
-        Deletes a provider configuration, which fails while routing strategies or
-        templates still reference it. Update those references first.
+        """Deletes a provider configuration.
+
+        A template that uses the provider directly
+        blocks the delete with a 409. Routing strategies that name the provider block it
+        only in a production environment. In any other environment the delete goes ahead
+        and updates those strategies: the provider is removed from each one, and a
+        strategy left with no providers is unlinked from every template that uses it and
+        then archived. To keep a strategy, change it before deleting the provider.
 
         Args:
           extra_headers: Send extra headers
