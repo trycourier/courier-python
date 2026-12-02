@@ -177,6 +177,16 @@ class TestTemplates:
 
     @pytest.mark.skip(reason="Mock server tests are disabled")
     @parametrize
+    def test_method_retrieve_with_all_params(self, client: Courier) -> None:
+        template = client.journeys.templates.retrieve(
+            notification_id="x",
+            template_id="x",
+            version="version",
+        )
+        assert_matches_type(JourneyTemplateGetResponse, template, path=["response"])
+
+    @pytest.mark.skip(reason="Mock server tests are disabled")
+    @parametrize
     def test_raw_response_retrieve(self, client: Courier) -> None:
         response = client.journeys.templates.with_raw_response.retrieve(
             notification_id="x",
@@ -1011,6 +1021,16 @@ class TestAsyncTemplates:
         template = await async_client.journeys.templates.retrieve(
             notification_id="x",
             template_id="x",
+        )
+        assert_matches_type(JourneyTemplateGetResponse, template, path=["response"])
+
+    @pytest.mark.skip(reason="Mock server tests are disabled")
+    @parametrize
+    async def test_method_retrieve_with_all_params(self, async_client: AsyncCourier) -> None:
+        template = await async_client.journeys.templates.retrieve(
+            notification_id="x",
+            template_id="x",
+            version="version",
         )
         assert_matches_type(JourneyTemplateGetResponse, template, path=["response"])
 

@@ -71,8 +71,8 @@ class PreferencesResource(SyncAPIResource):
         timeout: float | httpx.Timeout | None | NotGiven = not_given,
     ) -> PreferenceRetrieveResponse:
         """
-        Returns a user's preference overrides with paging, one entry per subscription
-        topic they have set a choice for.
+        Returns every subscription topic for a user, with paging: the user's own choice
+        where they have set one, and the topic's default otherwise.
 
         Args:
           tenant_id: Query the preferences of a user for this specific tenant context.
@@ -390,8 +390,8 @@ class AsyncPreferencesResource(AsyncAPIResource):
         timeout: float | httpx.Timeout | None | NotGiven = not_given,
     ) -> PreferenceRetrieveResponse:
         """
-        Returns a user's preference overrides with paging, one entry per subscription
-        topic they have set a choice for.
+        Returns every subscription topic for a user, with paging: the user's own choice
+        where they have set one, and the topic's default otherwise.
 
         Args:
           tenant_id: Query the preferences of a user for this specific tenant context.

@@ -136,8 +136,7 @@ class MessagesResource(SyncAPIResource):
               twilio, slack, msteams, etc. Allows multiple values to be set in query
               parameters.
 
-          recipient: A unique identifier representing the recipient associated with the requested
-              profile.
+          recipient: The recipient's user id or email address. Matches either.
 
           status: An indicator of the current status of the message. Allows multiple values to be
               set in query parameters.
@@ -442,8 +441,7 @@ class AsyncMessagesResource(AsyncAPIResource):
               twilio, slack, msteams, etc. Allows multiple values to be set in query
               parameters.
 
-          recipient: A unique identifier representing the recipient associated with the requested
-              profile.
+          recipient: The recipient's user id or email address. Matches either.
 
           status: An indicator of the current status of the message. Allows multiple values to be
               set in query parameters.

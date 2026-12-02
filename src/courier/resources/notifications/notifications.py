@@ -278,8 +278,9 @@ class NotificationsResource(SyncAPIResource):
     ) -> None:
         """Archives a notification template, preventing new sends from referencing it.
 
-        The
-        template stays retrievable for its version history.
+        An
+        archived template can't be retrieved afterwards: `GET /notifications/{id}`
+        returns 404.
 
         Args:
           extra_headers: Send extra headers
@@ -966,8 +967,9 @@ class AsyncNotificationsResource(AsyncAPIResource):
     ) -> None:
         """Archives a notification template, preventing new sends from referencing it.
 
-        The
-        template stays retrievable for its version history.
+        An
+        archived template can't be retrieved afterwards: `GET /notifications/{id}`
+        returns 404.
 
         Args:
           extra_headers: Send extra headers

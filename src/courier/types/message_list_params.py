@@ -50,10 +50,7 @@ class MessageListParams(TypedDict, total=False):
     """
 
     recipient: Optional[str]
-    """
-    A unique identifier representing the recipient associated with the requested
-    profile.
-    """
+    """The recipient's user id or email address. Matches either."""
 
     status: SequenceNotStr[Optional[str]]
     """An indicator of the current status of the message.

@@ -23,6 +23,7 @@ from ...types.journeys import (
     template_create_params,
     template_publish_params,
     template_replace_params,
+    template_retrieve_params,
     template_put_locale_params,
     template_put_content_params,
     template_retrieve_content_params,
@@ -132,6 +133,7 @@ class TemplatesResource(SyncAPIResource):
         notification_id: str,
         *,
         template_id: str,
+        version: str | Omit = omit,
         # Use the following arguments if you need to pass additional parameters to the API that aren't available via kwargs.
         # The extra values given here take precedence over values defined on the client or passed to this method.
         extra_headers: Headers | None = None,
@@ -141,9 +143,14 @@ class TemplatesResource(SyncAPIResource):
     ) -> JourneyTemplateGetResponse:
         """
         Returns a journey's own notification template with its name, brand, subscription
-        topic, and content. Defaults to the published version.
+        topic, and content. Defaults to the published version. Pass `version: draft` for
+        a template that was never published.
 
         Args:
+          version: Version to retrieve. One of "draft", "published", or a version string like
+              "v001". Defaults to "published", so a template that was never published needs
+              "draft".
+
           extra_headers: Send extra headers
 
           extra_query: Add additional query parameters to the request
@@ -163,7 +170,11 @@ class TemplatesResource(SyncAPIResource):
                 notification_id=notification_id,
             ),
             options=make_request_options(
-                extra_headers=extra_headers, extra_query=extra_query, extra_body=extra_body, timeout=timeout
+                extra_headers=extra_headers,
+                extra_query=extra_query,
+                extra_body=extra_body,
+                timeout=timeout,
+                query=maybe_transform({"version": version}, template_retrieve_params.TemplateRetrieveParams),
             ),
             cast_to=JourneyTemplateGetResponse,
         )
@@ -670,6 +681,7 @@ class AsyncTemplatesResource(AsyncAPIResource):
         notification_id: str,
         *,
         template_id: str,
+        version: str | Omit = omit,
         # Use the following arguments if you need to pass additional parameters to the API that aren't available via kwargs.
         # The extra values given here take precedence over values defined on the client or passed to this method.
         extra_headers: Headers | None = None,
@@ -679,9 +691,14 @@ class AsyncTemplatesResource(AsyncAPIResource):
     ) -> JourneyTemplateGetResponse:
         """
         Returns a journey's own notification template with its name, brand, subscription
-        topic, and content. Defaults to the published version.
+        topic, and content. Defaults to the published version. Pass `version: draft` for
+        a template that was never published.
 
         Args:
+          version: Version to retrieve. One of "draft", "published", or a version string like
+              "v001". Defaults to "published", so a template that was never published needs
+              "draft".
+
           extra_headers: Send extra headers
 
           extra_query: Add additional query parameters to the request
@@ -701,7 +718,13 @@ class AsyncTemplatesResource(AsyncAPIResource):
                 notification_id=notification_id,
             ),
             options=make_request_options(
-                extra_headers=extra_headers, extra_query=extra_query, extra_body=extra_body, timeout=timeout
+                extra_headers=extra_headers,
+                extra_query=extra_query,
+                extra_body=extra_body,
+                timeout=timeout,
+                query=await async_maybe_transform(
+                    {"version": version}, template_retrieve_params.TemplateRetrieveParams
+                ),
             ),
             cast_to=JourneyTemplateGetResponse,
         )
