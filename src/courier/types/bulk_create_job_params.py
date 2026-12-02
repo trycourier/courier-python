@@ -4,16 +4,17 @@ from __future__ import annotations
 
 from typing_extensions import Required, TypedDict
 
-from .inbound_bulk_message_param import InboundBulkMessageParam
-
 __all__ = ["BulkCreateJobParams"]
 
 
 class BulkCreateJobParams(TypedDict, total=False):
-    message: Required[InboundBulkMessageParam]
-    """Bulk message definition. Supports two formats:
+    message: Required["InboundBulkMessageParam"]
+    """The message every user in the job gets.
 
-    - V1 format: Requires `event` field (event ID or notification ID)
-    - V2 format: Optionally use `template` (notification ID) or `content` (Elemental
-      content) in addition to `event`
+    By default the job sends the template that `event` maps to, to each user's
+    `recipient`. Set `message` instead to send a send-style message (a `template` or
+    `content`) to each user's `to`. `event` is still required then, but ignored.
     """
+
+
+from .inbound_bulk_message_param import InboundBulkMessageParam

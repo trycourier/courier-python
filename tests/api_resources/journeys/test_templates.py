@@ -569,7 +569,26 @@ class TestTemplates:
             locale_id="x",
             template_id="x",
             notification_id="x",
-            elements=[{"id": "elem_1"}, {"id": "elem_2"}],
+            elements=[
+                {
+                    "id": "elem_1",
+                    "content": "Hola {{data.name}}.",
+                    "elements": [{"foo": "bar"}],
+                    "href": "href",
+                    "raw": {"foo": "bar"},
+                    "src": "src",
+                    "title": "title",
+                },
+                {
+                    "id": "elem_2",
+                    "content": "content",
+                    "elements": [{"foo": "bar"}],
+                    "href": "href",
+                    "raw": {"foo": "bar"},
+                    "src": "src",
+                    "title": "Bienvenido!",
+                },
+            ],
             state="DRAFT",
         )
         assert_matches_type(NotificationContentMutationResponse, template, path=["response"])
@@ -1389,7 +1408,26 @@ class TestAsyncTemplates:
             locale_id="x",
             template_id="x",
             notification_id="x",
-            elements=[{"id": "elem_1"}, {"id": "elem_2"}],
+            elements=[
+                {
+                    "id": "elem_1",
+                    "content": "Hola {{data.name}}.",
+                    "elements": [{"foo": "bar"}],
+                    "href": "href",
+                    "raw": {"foo": "bar"},
+                    "src": "src",
+                    "title": "title",
+                },
+                {
+                    "id": "elem_2",
+                    "content": "content",
+                    "elements": [{"foo": "bar"}],
+                    "href": "href",
+                    "raw": {"foo": "bar"},
+                    "src": "src",
+                    "title": "Bienvenido!",
+                },
+            ],
             state="DRAFT",
         )
         assert_matches_type(NotificationContentMutationResponse, template, path=["response"])

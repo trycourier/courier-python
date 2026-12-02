@@ -7,9 +7,11 @@ from . import (
     tenants,
     audience,
     journey_response,
+    inbound_bulk_message,
     audience_list_response,
     element_with_checksums,
     audience_update_response,
+    bulk_retrieve_job_response,
     notification_list_response,
     routing_strategy_get_response,
     notification_content_get_response,
@@ -408,6 +410,8 @@ if _compat.PYDANTIC_V1:
     audience_update_response.AudienceUpdateResponse.update_forward_refs()  # type: ignore
     audience_list_response.AudienceListResponse.update_forward_refs()  # type: ignore
     journey_response.JourneyResponse.update_forward_refs()  # type: ignore
+    inbound_bulk_message.InboundBulkMessage.update_forward_refs()  # type: ignore
+    bulk_retrieve_job_response.BulkRetrieveJobResponse.update_forward_refs()  # type: ignore
     element_with_checksums.ElementWithChecksums.update_forward_refs()  # type: ignore
     notification_content_get_response.NotificationContentGetResponse.update_forward_refs()  # type: ignore
     notification_list_response.NotificationListResponse.update_forward_refs()  # type: ignore
@@ -421,6 +425,8 @@ else:
     audience_update_response.AudienceUpdateResponse.model_rebuild(_parent_namespace_depth=0)
     audience_list_response.AudienceListResponse.model_rebuild(_parent_namespace_depth=0)
     journey_response.JourneyResponse.model_rebuild(_parent_namespace_depth=0)
+    inbound_bulk_message.InboundBulkMessage.model_rebuild(_parent_namespace_depth=0)
+    bulk_retrieve_job_response.BulkRetrieveJobResponse.model_rebuild(_parent_namespace_depth=0)
     element_with_checksums.ElementWithChecksums.model_rebuild(_parent_namespace_depth=0)
     notification_content_get_response.NotificationContentGetResponse.model_rebuild(_parent_namespace_depth=0)
     notification_list_response.NotificationListResponse.model_rebuild(_parent_namespace_depth=0)

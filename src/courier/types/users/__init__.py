@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from .user_token import UserToken as UserToken
 from .topic_preference import TopicPreference as TopicPreference
+from .user_token_param import UserTokenParam as UserTokenParam
 from .tenant_list_params import TenantListParams as TenantListParams
 from .token_list_response import TokenListResponse as TokenListResponse
 from .token_update_params import TokenUpdateParams as TokenUpdateParams
@@ -12,6 +13,7 @@ from .bulk_preference_topic import BulkPreferenceTopic as BulkPreferenceTopic
 from .token_add_single_params import TokenAddSingleParams as TokenAddSingleParams
 from .token_retrieve_response import TokenRetrieveResponse as TokenRetrieveResponse
 from .tenant_add_single_params import TenantAddSingleParams as TenantAddSingleParams
+from .token_add_multiple_params import TokenAddMultipleParams as TokenAddMultipleParams
 from .preference_retrieve_params import PreferenceRetrieveParams as PreferenceRetrieveParams
 from .tenant_add_multiple_params import TenantAddMultipleParams as TenantAddMultipleParams
 from .preference_retrieve_response import PreferenceRetrieveResponse as PreferenceRetrieveResponse

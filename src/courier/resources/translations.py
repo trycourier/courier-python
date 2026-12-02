@@ -73,6 +73,7 @@ class TranslationsResource(SyncAPIResource):
             raise ValueError(f"Expected a non-empty value for `domain` but received {domain!r}")
         if not locale:
             raise ValueError(f"Expected a non-empty value for `locale` but received {locale!r}")
+        extra_headers = {"Accept": "text/plain", **(extra_headers or {})}
         return self._get(
             path_template("/translations/{domain}/{locale}", domain=domain, locale=locale),
             options=make_request_options(
@@ -176,6 +177,7 @@ class AsyncTranslationsResource(AsyncAPIResource):
             raise ValueError(f"Expected a non-empty value for `domain` but received {domain!r}")
         if not locale:
             raise ValueError(f"Expected a non-empty value for `locale` but received {locale!r}")
+        extra_headers = {"Accept": "text/plain", **(extra_headers or {})}
         return await self._get(
             path_template("/translations/{domain}/{locale}", domain=domain, locale=locale),
             options=make_request_options(

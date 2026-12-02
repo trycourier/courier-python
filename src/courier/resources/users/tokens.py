@@ -17,8 +17,9 @@ from ..._response import (
     async_to_raw_response_wrapper,
     async_to_streamed_response_wrapper,
 )
-from ...types.users import token_update_params, token_add_single_params
+from ...types.users import token_update_params, token_add_single_params, token_add_multiple_params
 from ..._base_client import make_request_options
+from ...types.users.user_token_param import UserTokenParam
 from ...types.users.token_list_response import TokenListResponse
 from ...types.users.token_retrieve_response import TokenRetrieveResponse
 
@@ -202,6 +203,7 @@ class TokensResource(SyncAPIResource):
         self,
         user_id: str,
         *,
+        tokens: Iterable[UserTokenParam],
         # Use the following arguments if you need to pass additional parameters to the API that aren't available via kwargs.
         # The extra values given here take precedence over values defined on the client or passed to this method.
         extra_headers: Headers | None = None,
@@ -209,11 +211,15 @@ class TokensResource(SyncAPIResource):
         extra_body: Body | None = None,
         timeout: float | httpx.Timeout | None | NotGiven = not_given,
     ) -> None:
-        """
-        Registers several device tokens for a user in one call, overwriting any stored
-        token with a matching value.
+        """Replaces a user's device tokens with the list you send.
+
+        Every stored token that
+        isn't in the list is deleted. To add or update one token and keep the rest, use
+        `PUT /users/{user_id}/tokens/{token}`.
 
         Args:
+          tokens: Every device token the user should have after this call.
+
           extra_headers: Send extra headers
 
           extra_query: Add additional query parameters to the request
@@ -227,6 +233,7 @@ class TokensResource(SyncAPIResource):
         extra_headers = {"Accept": "*/*", **(extra_headers or {})}
         return self._put(
             path_template("/users/{user_id}/tokens", user_id=user_id),
+            body=maybe_transform({"tokens": tokens}, token_add_multiple_params.TokenAddMultipleParams),
             options=make_request_options(
                 extra_headers=extra_headers, extra_query=extra_query, extra_body=extra_body, timeout=timeout
             ),
@@ -477,6 +484,7 @@ class AsyncTokensResource(AsyncAPIResource):
         self,
         user_id: str,
         *,
+        tokens: Iterable[UserTokenParam],
         # Use the following arguments if you need to pass additional parameters to the API that aren't available via kwargs.
         # The extra values given here take precedence over values defined on the client or passed to this method.
         extra_headers: Headers | None = None,
@@ -484,11 +492,15 @@ class AsyncTokensResource(AsyncAPIResource):
         extra_body: Body | None = None,
         timeout: float | httpx.Timeout | None | NotGiven = not_given,
     ) -> None:
-        """
-        Registers several device tokens for a user in one call, overwriting any stored
-        token with a matching value.
+        """Replaces a user's device tokens with the list you send.
+
+        Every stored token that
+        isn't in the list is deleted. To add or update one token and keep the rest, use
+        `PUT /users/{user_id}/tokens/{token}`.
 
         Args:
+          tokens: Every device token the user should have after this call.
+
           extra_headers: Send extra headers
 
           extra_query: Add additional query parameters to the request
@@ -502,6 +514,7 @@ class AsyncTokensResource(AsyncAPIResource):
         extra_headers = {"Accept": "*/*", **(extra_headers or {})}
         return await self._put(
             path_template("/users/{user_id}/tokens", user_id=user_id),
+            body=await async_maybe_transform({"tokens": tokens}, token_add_multiple_params.TokenAddMultipleParams),
             options=make_request_options(
                 extra_headers=extra_headers, extra_query=extra_query, extra_body=extra_body, timeout=timeout
             ),
