@@ -88,6 +88,69 @@ class TestBulk:
                 },
                 "data": {"campaign": "bar"},
                 "locale": {"foo": {"foo": "bar"}},
+                "message": {
+                    "brand_id": "brand_id",
+                    "channels": {
+                        "foo": {
+                            "brand_id": "brand_id",
+                            "if": "if",
+                            "metadata": {
+                                "utm": {
+                                    "campaign": "campaign",
+                                    "content": "content",
+                                    "medium": "medium",
+                                    "source": "source",
+                                    "term": "term",
+                                }
+                            },
+                            "override": {"foo": "bar"},
+                            "providers": ["string"],
+                            "routing_method": "all",
+                            "timeouts": {
+                                "channel": 0,
+                                "provider": 0,
+                            },
+                        }
+                    },
+                    "content": {
+                        "body": "body",
+                        "title": "title",
+                    },
+                    "data": {"foo": "bar"},
+                    "metadata": {
+                        "event": "event",
+                        "tags": ["string"],
+                        "trace_id": "trace_id",
+                        "utm": {
+                            "campaign": "campaign",
+                            "content": "content",
+                            "medium": "medium",
+                            "source": "source",
+                            "term": "term",
+                        },
+                    },
+                    "providers": {
+                        "foo": {
+                            "if": "if",
+                            "metadata": {
+                                "utm": {
+                                    "campaign": "campaign",
+                                    "content": "content",
+                                    "medium": "medium",
+                                    "source": "source",
+                                    "term": "term",
+                                }
+                            },
+                            "override": {"foo": "bar"},
+                            "timeouts": 0,
+                        }
+                    },
+                    "routing": {
+                        "channels": ["string"],
+                        "method": "all",
+                    },
+                    "template": "template",
+                },
                 "override": {"foo": "bar"},
                 "template": "template",
             },
@@ -328,6 +391,69 @@ class TestAsyncBulk:
                 },
                 "data": {"campaign": "bar"},
                 "locale": {"foo": {"foo": "bar"}},
+                "message": {
+                    "brand_id": "brand_id",
+                    "channels": {
+                        "foo": {
+                            "brand_id": "brand_id",
+                            "if": "if",
+                            "metadata": {
+                                "utm": {
+                                    "campaign": "campaign",
+                                    "content": "content",
+                                    "medium": "medium",
+                                    "source": "source",
+                                    "term": "term",
+                                }
+                            },
+                            "override": {"foo": "bar"},
+                            "providers": ["string"],
+                            "routing_method": "all",
+                            "timeouts": {
+                                "channel": 0,
+                                "provider": 0,
+                            },
+                        }
+                    },
+                    "content": {
+                        "body": "body",
+                        "title": "title",
+                    },
+                    "data": {"foo": "bar"},
+                    "metadata": {
+                        "event": "event",
+                        "tags": ["string"],
+                        "trace_id": "trace_id",
+                        "utm": {
+                            "campaign": "campaign",
+                            "content": "content",
+                            "medium": "medium",
+                            "source": "source",
+                            "term": "term",
+                        },
+                    },
+                    "providers": {
+                        "foo": {
+                            "if": "if",
+                            "metadata": {
+                                "utm": {
+                                    "campaign": "campaign",
+                                    "content": "content",
+                                    "medium": "medium",
+                                    "source": "source",
+                                    "term": "term",
+                                }
+                            },
+                            "override": {"foo": "bar"},
+                            "timeouts": 0,
+                        }
+                    },
+                    "routing": {
+                        "channels": ["string"],
+                        "method": "all",
+                    },
+                    "template": "template",
+                },
                 "override": {"foo": "bar"},
                 "template": "template",
             },
