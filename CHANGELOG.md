@@ -1,5 +1,19 @@
 # Changelog
 
+## [10.4.2](https://github.com/trycourier/courier-python/compare/v10.4.1...v10.4.2) (2026-12-03)
+
+
+### Chores
+
+* **api:** regenerate SDK ([#241](https://github.com/trycourier/courier-python/issues/241)) ([d970b80](https://github.com/trycourier/courier-python/commit/d970b806d450fe2c9b845a2cde6026183f9c4230))
+
+
+### Documentation
+
+* **api:** say profile preferences are the legacy store and a replace keeps them [C-22760] ([#244](https://github.com/trycourier/courier-python/issues/244)) ([dae759c](https://github.com/trycourier/courier-python/commit/dae759ceeb6a2ecdc3bcebcf765d0183033efa84))
+* **api:** say replaces start from the draft and rollbacks replace it; real tenant template versions [C-22756] ([#243](https://github.com/trycourier/courier-python/issues/243)) ([e32dc0b](https://github.com/trycourier/courier-python/commit/e32dc0bcc04070cd543e9bb91bd5a76b0dc120be))
+* **api:** say template name and tags aren't versioned, and tenant template reads report v0 [C-22756] ([#245](https://github.com/trycourier/courier-python/issues/245)) ([4fc4e52](https://github.com/trycourier/courier-python/commit/4fc4e522296f3a10f6a6253a0c9bd6c411891ba3))
+
 ## [10.4.1](https://github.com/trycourier/courier-python/compare/v10.4.0...v10.4.1) (2026-12-03)
 
 
