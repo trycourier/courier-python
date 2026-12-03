@@ -476,7 +476,7 @@ class JourneysResource(SyncAPIResource):
     ) -> JourneyVersionsListResponse:
         """
         Lists a journey's published versions, most recent first, so you have a version
-        id to roll back to. Paged by cursor.
+        id to roll back to. Every version comes back in one page.
 
         Args:
           extra_headers: Send extra headers
@@ -1023,7 +1023,7 @@ class AsyncJourneysResource(AsyncAPIResource):
     ) -> JourneyVersionsListResponse:
         """
         Lists a journey's published versions, most recent first, so you have a version
-        id to roll back to. Paged by cursor.
+        id to roll back to. Every version comes back in one page.
 
         Args:
           extra_headers: Send extra headers
