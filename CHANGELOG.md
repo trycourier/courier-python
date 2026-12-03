@@ -1,5 +1,19 @@
 # Changelog
 
+## [10.4.0](https://github.com/trycourier/courier-python/compare/v10.3.0...v10.4.0) (2026-12-03)
+
+
+### Features
+
+* **api:** journey template versions, optional recipient _type, accurate descriptions ([#237](https://github.com/trycourier/courier-python/issues/237)) ([747b9da](https://github.com/trycourier/courier-python/commit/747b9da1da809a52748f3c2a686bbdb9bc0cd933))
+
+
+### Bug Fixes
+
+* **api:** content replace requires version ([#238](https://github.com/trycourier/courier-python/issues/238)) ([4278f51](https://github.com/trycourier/courier-python/commit/4278f516cfe6a69818d071ebc75165e1ed7c7839))
+* **api:** correct request shapes the MCP end-to-end run found ([#236](https://github.com/trycourier/courier-python/issues/236)) ([9ffda35](https://github.com/trycourier/courier-python/commit/9ffda352e7c83e26f29e5f9885a7d7e783c12b35))
+* **api:** say what deleting a provider does to routing strategies ([#286](https://github.com/trycourier/courier-python/issues/286)) ([#234](https://github.com/trycourier/courier-python/issues/234)) ([af8ef71](https://github.com/trycourier/courier-python/commit/af8ef71f7e85b9c4a633b32a65bc543f61ba856b))
+
 ## [10.3.0](https://github.com/trycourier/courier-python/compare/v10.2.0...v10.3.0) (2026-11-24)
 
 
