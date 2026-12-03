@@ -19,4 +19,7 @@ class BaseTemplateTenantAssociation(BaseModel):
     """The timestamp at which the template was last updated"""
 
     version: str
-    """The version of the template"""
+    """
+    The version of the template: "v" followed by an ISO 8601 timestamp (e.g.,
+    "v2026-11-20T15:04:05.123Z").
+    """

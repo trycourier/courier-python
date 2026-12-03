@@ -455,7 +455,9 @@ class NotificationsResource(SyncAPIResource):
         """Publish a notification template.
 
         Publishes the current draft by default. Pass a
-        version in the request body to publish a specific historical version.
+        version in the request body to publish a specific historical version. Publishing
+        a historical version also replaces the draft with it, so unpublished changes are
+        lost.
 
         Args:
           version: Historical version to publish (e.g. "v001"). Omit to publish the current draft.
@@ -505,7 +507,10 @@ class NotificationsResource(SyncAPIResource):
         """Replaces all Elemental content in a template, overwriting every existing
         element.
 
-        Supported for V2 templates only, not V1 blocks and channels.
+        Supported for V2 templates only, not V1 blocks and channels. To edit,
+        start from the draft's content
+        (`GET /notifications/{id}/content?version=draft`), or unpublished changes are
+        lost.
 
         Args:
           content: Elemental content payload. It replaces the template's draft content.
@@ -663,7 +668,9 @@ class NotificationsResource(SyncAPIResource):
     ) -> NotificationTemplateResponse:
         """
         Replaces a notification template in full, so send every field rather than only
-        the ones you want changed. Publish separately to make it live.
+        the ones you want changed. Publish separately to make it live. To edit, start
+        from the draft (`GET /notifications/{id}?version=draft`), not the published
+        version, or unpublished changes are lost.
 
         Args:
           notification: Template fields accepted in POST and PUT request bodies, nested under a
@@ -1144,7 +1151,9 @@ class AsyncNotificationsResource(AsyncAPIResource):
         """Publish a notification template.
 
         Publishes the current draft by default. Pass a
-        version in the request body to publish a specific historical version.
+        version in the request body to publish a specific historical version. Publishing
+        a historical version also replaces the draft with it, so unpublished changes are
+        lost.
 
         Args:
           version: Historical version to publish (e.g. "v001"). Omit to publish the current draft.
@@ -1196,7 +1205,10 @@ class AsyncNotificationsResource(AsyncAPIResource):
         """Replaces all Elemental content in a template, overwriting every existing
         element.
 
-        Supported for V2 templates only, not V1 blocks and channels.
+        Supported for V2 templates only, not V1 blocks and channels. To edit,
+        start from the draft's content
+        (`GET /notifications/{id}/content?version=draft`), or unpublished changes are
+        lost.
 
         Args:
           content: Elemental content payload. It replaces the template's draft content.
@@ -1354,7 +1366,9 @@ class AsyncNotificationsResource(AsyncAPIResource):
     ) -> NotificationTemplateResponse:
         """
         Replaces a notification template in full, so send every field rather than only
-        the ones you want changed. Publish separately to make it live.
+        the ones you want changed. Publish separately to make it live. To edit, start
+        from the draft (`GET /notifications/{id}?version=draft`), not the published
+        version, or unpublished changes are lost.
 
         Args:
           notification: Template fields accepted in POST and PUT request bodies, nested under a

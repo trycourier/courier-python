@@ -58,8 +58,8 @@ class VersionsResource(SyncAPIResource):
         timeout: float | httpx.Timeout | None | NotGiven = not_given,
     ) -> BaseTemplateTenantAssociation:
         """
-        Returns one version of a tenant template, addressed by version number or by
-        latest, with its content and publish timestamp.
+        Returns one version of a tenant template, addressed by its version string or by
+        `latest` or `published`, with its content and publish timestamp.
 
         Args:
           extra_headers: Send extra headers
@@ -128,8 +128,8 @@ class AsyncVersionsResource(AsyncAPIResource):
         timeout: float | httpx.Timeout | None | NotGiven = not_given,
     ) -> BaseTemplateTenantAssociation:
         """
-        Returns one version of a tenant template, addressed by version number or by
-        latest, with its content and publish timestamp.
+        Returns one version of a tenant template, addressed by its version string or by
+        `latest` or `published`, with its content and publish timestamp.
 
         Args:
           extra_headers: Send extra headers
