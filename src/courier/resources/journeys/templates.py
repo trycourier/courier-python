@@ -389,7 +389,7 @@ class TemplatesResource(SyncAPIResource):
         Overwrites all elements in the template draft with the provided content.
 
         Args:
-          content: Elemental content payload. The server defaults `version` when omitted.
+          content: Elemental content payload. It replaces the template's draft content.
 
           state: Template state. Defaults to `DRAFT`.
 
@@ -939,7 +939,7 @@ class AsyncTemplatesResource(AsyncAPIResource):
         Overwrites all elements in the template draft with the provided content.
 
         Args:
-          content: Elemental content payload. The server defaults `version` when omitted.
+          content: Elemental content payload. It replaces the template's draft content.
 
           state: Template state. Defaults to `DRAFT`.
 

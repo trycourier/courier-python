@@ -16,19 +16,19 @@ class TemplatePutContentParams(TypedDict, total=False):
     template_id: Required[Annotated[str, PropertyInfo(alias="templateId")]]
 
     content: Required[Content]
-    """Elemental content payload. The server defaults `version` when omitted."""
+    """Elemental content payload. It replaces the template's draft content."""
 
     state: NotificationTemplateState
     """Template state. Defaults to `DRAFT`."""
 
 
 class Content(TypedDict, total=False):
-    """Elemental content payload. The server defaults `version` when omitted."""
+    """Elemental content payload. It replaces the template's draft content."""
 
     elements: Required[Iterable[ElementalNode]]
 
-    version: str
-    """Content version identifier (e.g., `2022-01-01`).
+    version: Required[str]
+    """The Elemental content version.
 
-    Optional; server defaults when omitted.
+    Use `2022-01-01`. A request without it is rejected.
     """
