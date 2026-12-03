@@ -508,7 +508,7 @@ class NotificationsResource(SyncAPIResource):
         Supported for V2 templates only, not V1 blocks and channels.
 
         Args:
-          content: Elemental content payload. The server defaults `version` when omitted.
+          content: Elemental content payload. It replaces the template's draft content.
 
           state: Template state. Defaults to `DRAFT`.
 
@@ -1199,7 +1199,7 @@ class AsyncNotificationsResource(AsyncAPIResource):
         Supported for V2 templates only, not V1 blocks and channels.
 
         Args:
-          content: Elemental content payload. The server defaults `version` when omitted.
+          content: Elemental content payload. It replaces the template's draft content.
 
           state: Template state. Defaults to `DRAFT`.
 

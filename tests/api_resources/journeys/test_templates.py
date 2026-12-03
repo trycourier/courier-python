@@ -454,7 +454,10 @@ class TestTemplates:
         template = client.journeys.templates.put_content(
             notification_id="x",
             template_id="x",
-            content={"elements": [{}]},
+            content={
+                "elements": [{}],
+                "version": "2022-01-01",
+            },
         )
         assert_matches_type(NotificationContentMutationResponse, template, path=["response"])
 
@@ -520,7 +523,10 @@ class TestTemplates:
         response = client.journeys.templates.with_raw_response.put_content(
             notification_id="x",
             template_id="x",
-            content={"elements": [{}]},
+            content={
+                "elements": [{}],
+                "version": "2022-01-01",
+            },
         )
 
         assert response.is_closed is True
@@ -534,7 +540,10 @@ class TestTemplates:
         with client.journeys.templates.with_streaming_response.put_content(
             notification_id="x",
             template_id="x",
-            content={"elements": [{}]},
+            content={
+                "elements": [{}],
+                "version": "2022-01-01",
+            },
         ) as response:
             assert not response.is_closed
             assert response.http_request.headers.get("X-Stainless-Lang") == "python"
@@ -551,14 +560,20 @@ class TestTemplates:
             client.journeys.templates.with_raw_response.put_content(
                 notification_id="x",
                 template_id="",
-                content={"elements": [{}]},
+                content={
+                    "elements": [{}],
+                    "version": "2022-01-01",
+                },
             )
 
         with pytest.raises(ValueError, match=r"Expected a non-empty value for `notification_id` but received ''"):
             client.journeys.templates.with_raw_response.put_content(
                 notification_id="",
                 template_id="x",
-                content={"elements": [{}]},
+                content={
+                    "elements": [{}],
+                    "version": "2022-01-01",
+                },
             )
 
     @pytest.mark.skip(reason="Mock server tests are disabled")
@@ -1303,7 +1318,10 @@ class TestAsyncTemplates:
         template = await async_client.journeys.templates.put_content(
             notification_id="x",
             template_id="x",
-            content={"elements": [{}]},
+            content={
+                "elements": [{}],
+                "version": "2022-01-01",
+            },
         )
         assert_matches_type(NotificationContentMutationResponse, template, path=["response"])
 
@@ -1369,7 +1387,10 @@ class TestAsyncTemplates:
         response = await async_client.journeys.templates.with_raw_response.put_content(
             notification_id="x",
             template_id="x",
-            content={"elements": [{}]},
+            content={
+                "elements": [{}],
+                "version": "2022-01-01",
+            },
         )
 
         assert response.is_closed is True
@@ -1383,7 +1404,10 @@ class TestAsyncTemplates:
         async with async_client.journeys.templates.with_streaming_response.put_content(
             notification_id="x",
             template_id="x",
-            content={"elements": [{}]},
+            content={
+                "elements": [{}],
+                "version": "2022-01-01",
+            },
         ) as response:
             assert not response.is_closed
             assert response.http_request.headers.get("X-Stainless-Lang") == "python"
@@ -1400,14 +1424,20 @@ class TestAsyncTemplates:
             await async_client.journeys.templates.with_raw_response.put_content(
                 notification_id="x",
                 template_id="",
-                content={"elements": [{}]},
+                content={
+                    "elements": [{}],
+                    "version": "2022-01-01",
+                },
             )
 
         with pytest.raises(ValueError, match=r"Expected a non-empty value for `notification_id` but received ''"):
             await async_client.journeys.templates.with_raw_response.put_content(
                 notification_id="",
                 template_id="x",
-                content={"elements": [{}]},
+                content={
+                    "elements": [{}],
+                    "version": "2022-01-01",
+                },
             )
 
     @pytest.mark.skip(reason="Mock server tests are disabled")

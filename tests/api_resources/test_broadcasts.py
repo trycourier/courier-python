@@ -315,7 +315,10 @@ class TestBroadcasts:
     def test_method_put_content(self, client: Courier) -> None:
         broadcast = client.broadcasts.put_content(
             broadcast_id="broadcastId",
-            content={"elements": [{}, {}]},
+            content={
+                "elements": [{}, {}],
+                "version": "2022-01-01",
+            },
         )
         assert_matches_type(NotificationContentMutationResponse, broadcast, path=["response"])
 
@@ -365,7 +368,10 @@ class TestBroadcasts:
     def test_raw_response_put_content(self, client: Courier) -> None:
         response = client.broadcasts.with_raw_response.put_content(
             broadcast_id="broadcastId",
-            content={"elements": [{}, {}]},
+            content={
+                "elements": [{}, {}],
+                "version": "2022-01-01",
+            },
         )
 
         assert response.is_closed is True
@@ -378,7 +384,10 @@ class TestBroadcasts:
     def test_streaming_response_put_content(self, client: Courier) -> None:
         with client.broadcasts.with_streaming_response.put_content(
             broadcast_id="broadcastId",
-            content={"elements": [{}, {}]},
+            content={
+                "elements": [{}, {}],
+                "version": "2022-01-01",
+            },
         ) as response:
             assert not response.is_closed
             assert response.http_request.headers.get("X-Stainless-Lang") == "python"
@@ -394,7 +403,10 @@ class TestBroadcasts:
         with pytest.raises(ValueError, match=r"Expected a non-empty value for `broadcast_id` but received ''"):
             client.broadcasts.with_raw_response.put_content(
                 broadcast_id="",
-                content={"elements": [{}, {}]},
+                content={
+                    "elements": [{}, {}],
+                    "version": "2022-01-01",
+                },
             )
 
     @pytest.mark.skip(reason="Mock server tests are disabled")
@@ -863,7 +875,10 @@ class TestAsyncBroadcasts:
     async def test_method_put_content(self, async_client: AsyncCourier) -> None:
         broadcast = await async_client.broadcasts.put_content(
             broadcast_id="broadcastId",
-            content={"elements": [{}, {}]},
+            content={
+                "elements": [{}, {}],
+                "version": "2022-01-01",
+            },
         )
         assert_matches_type(NotificationContentMutationResponse, broadcast, path=["response"])
 
@@ -913,7 +928,10 @@ class TestAsyncBroadcasts:
     async def test_raw_response_put_content(self, async_client: AsyncCourier) -> None:
         response = await async_client.broadcasts.with_raw_response.put_content(
             broadcast_id="broadcastId",
-            content={"elements": [{}, {}]},
+            content={
+                "elements": [{}, {}],
+                "version": "2022-01-01",
+            },
         )
 
         assert response.is_closed is True
@@ -926,7 +944,10 @@ class TestAsyncBroadcasts:
     async def test_streaming_response_put_content(self, async_client: AsyncCourier) -> None:
         async with async_client.broadcasts.with_streaming_response.put_content(
             broadcast_id="broadcastId",
-            content={"elements": [{}, {}]},
+            content={
+                "elements": [{}, {}],
+                "version": "2022-01-01",
+            },
         ) as response:
             assert not response.is_closed
             assert response.http_request.headers.get("X-Stainless-Lang") == "python"
@@ -942,7 +963,10 @@ class TestAsyncBroadcasts:
         with pytest.raises(ValueError, match=r"Expected a non-empty value for `broadcast_id` but received ''"):
             await async_client.broadcasts.with_raw_response.put_content(
                 broadcast_id="",
-                content={"elements": [{}, {}]},
+                content={
+                    "elements": [{}, {}],
+                    "version": "2022-01-01",
+                },
             )
 
     @pytest.mark.skip(reason="Mock server tests are disabled")

@@ -351,7 +351,7 @@ class BroadcastsResource(SyncAPIResource):
         broadcast is sent or scheduled.
 
         Args:
-          content: Elemental content payload. The server defaults `version` when omitted.
+          content: Elemental content payload. It replaces the template's draft content.
 
           state: Template state. Defaults to `DRAFT`.
 
@@ -846,7 +846,7 @@ class AsyncBroadcastsResource(AsyncAPIResource):
         broadcast is sent or scheduled.
 
         Args:
-          content: Elemental content payload. The server defaults `version` when omitted.
+          content: Elemental content payload. It replaces the template's draft content.
 
           state: Template state. Defaults to `DRAFT`.
 
