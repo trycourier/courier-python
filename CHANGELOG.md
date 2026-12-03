@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.4.1](https://github.com/trycourier/courier-python/compare/v10.4.0...v10.4.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **api:** say journey versions come back in one page, with the journey's created time ([#239](https://github.com/trycourier/courier-python/issues/239)) ([70fe0f3](https://github.com/trycourier/courier-python/commit/70fe0f366bc82d48f79394e4ebb326770304d834))
+
 ## [10.4.0](https://github.com/trycourier/courier-python/compare/v10.3.0...v10.4.0) (2026-12-03)
 
 
