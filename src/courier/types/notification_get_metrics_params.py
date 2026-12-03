@@ -31,8 +31,9 @@ class NotificationGetMetricsParams(TypedDict, total=False):
     lookback: str
     """
     The length of the window, counted back from now, as an ISO 8601 duration
-    (`P30D`, `P12W`, `PT12H`). Defaults to `P30D`, and is ignored when `start` and
-    `end` are supplied. A malformed or non-positive duration returns `400`.
+    (`P30D`, `P12W`, `PT12H`). Leave it out when you send `start` and `end`:
+    combining them returns `400`. With none of the three, the window is the last 30
+    days. A malformed or non-positive duration returns `400`.
     """
 
     start: Annotated[Union[str, datetime], PropertyInfo(format="iso8601")]
