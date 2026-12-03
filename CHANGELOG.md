@@ -1,5 +1,17 @@
 # Changelog
 
+## [10.4.3](https://github.com/trycourier/courier-python/compare/v10.4.2...v10.4.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* **api:** metrics take lookback or start/end, not both, and lookback has no default ([#248](https://github.com/trycourier/courier-python/issues/248)) ([8068b27](https://github.com/trycourier/courier-python/commit/8068b2768bb071826efeeeea88c095c5e0531857))
+
+
+### Chores
+
+* **api:** regenerate SDK ([#246](https://github.com/trycourier/courier-python/issues/246)) ([f9a9c91](https://github.com/trycourier/courier-python/commit/f9a9c9198b2fa7a1c7b435e960c4b3ac4fb4a2ed))
+
 ## [10.4.2](https://github.com/trycourier/courier-python/compare/v10.4.1...v10.4.2) (2026-12-03)
 
 
