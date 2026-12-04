@@ -115,8 +115,8 @@ class MessagesResource(SyncAPIResource):
         recipient, channel, and provider. Paged by cursor.
 
         Args:
-          archived: A boolean value that indicates whether archived messages should be included in
-              the response.
+          archived: Filters on archive state. `true` returns only archived messages, and `false`
+              returns only messages that are not archived. Leave it out to return both.
 
           cursor: A unique identifier that allows for fetching the next set of messages.
 
@@ -420,8 +420,8 @@ class AsyncMessagesResource(AsyncAPIResource):
         recipient, channel, and provider. Paged by cursor.
 
         Args:
-          archived: A boolean value that indicates whether archived messages should be included in
-              the response.
+          archived: Filters on archive state. `true` returns only archived messages, and `false`
+              returns only messages that are not archived. Leave it out to return both.
 
           cursor: A unique identifier that allows for fetching the next set of messages.
 
