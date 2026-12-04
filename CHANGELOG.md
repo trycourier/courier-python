@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.4.4](https://github.com/trycourier/courier-python/compare/v10.4.3...v10.4.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **agent-tools:** keep slash ids in one path segment, drop null and empty query values, refuse misplaced arguments ([#249](https://github.com/trycourier/courier-python/issues/249)) ([751107b](https://github.com/trycourier/courier-python/commit/751107bbb43cf017e1f5a429f75740dc2000879f))
+
 ## [10.4.3](https://github.com/trycourier/courier-python/compare/v10.4.2...v10.4.3) (2026-12-03)
 
 
