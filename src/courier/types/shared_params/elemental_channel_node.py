@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from typing import Dict, Iterable, Optional
 
+from .locales import Locales
 from .elemental_base_node import ElementalBaseNode
 from .elemental_node_non_channel import ElementalNodeNonChannel
 
@@ -28,6 +29,14 @@ class ElementalChannelNode(ElementalBaseNode, total=False):
     cannot nest, so these are any node except another channel block.
     """
 
+    font_family: Optional[str]
+    """Email only.
+
+    The CSS `font-family` stack for the rendered email, such as
+    `Roboto, Arial, sans-serif`. Google Fonts are loaded automatically. Defaults to
+    `Helvetica, Arial, sans-serif`.
+    """
+
     font_size: Optional[str]
     """Email only.
 
@@ -41,6 +50,14 @@ class ElementalChannelNode(ElementalBaseNode, total=False):
 
     Document-level line height (CSS px or unitless multiplier, e.g. `24px` or `1.5`)
     applied to all body content unless overridden per block.
+    """
+
+    locales: Optional[Locales]
+    """Region specific content.
+
+    See
+    [locales docs](https://www.courier.com/docs/platform/content/elemental/locales/)
+    for more details.
     """
 
     padding: Optional[str]

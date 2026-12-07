@@ -144,7 +144,6 @@ class TestProfiles:
                 {
                     "op": "replace",
                     "path": "/email",
-                    "value": "jdoe@example.com",
                 }
             ],
         )
@@ -159,7 +158,6 @@ class TestProfiles:
                 {
                     "op": "replace",
                     "path": "/email",
-                    "value": "jdoe@example.com",
                 }
             ],
         )
@@ -178,7 +176,6 @@ class TestProfiles:
                 {
                     "op": "replace",
                     "path": "/email",
-                    "value": "jdoe@example.com",
                 }
             ],
         ) as response:
@@ -200,7 +197,6 @@ class TestProfiles:
                     {
                         "op": "replace",
                         "path": "/email",
-                        "value": "jdoe@example.com",
                     }
                 ],
             )
@@ -438,7 +434,6 @@ class TestAsyncProfiles:
                 {
                     "op": "replace",
                     "path": "/email",
-                    "value": "jdoe@example.com",
                 }
             ],
         )
@@ -453,7 +448,6 @@ class TestAsyncProfiles:
                 {
                     "op": "replace",
                     "path": "/email",
-                    "value": "jdoe@example.com",
                 }
             ],
         )
@@ -472,7 +466,6 @@ class TestAsyncProfiles:
                 {
                     "op": "replace",
                     "path": "/email",
-                    "value": "jdoe@example.com",
                 }
             ],
         ) as response:
@@ -494,7 +487,6 @@ class TestAsyncProfiles:
                     {
                         "op": "replace",
                         "path": "/email",
-                        "value": "jdoe@example.com",
                     }
                 ],
             )

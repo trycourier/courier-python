@@ -6,6 +6,7 @@ from typing import Union
 from typing_extensions import Literal, TypeAlias
 
 from .elemental_html_node import ElementalHTMLNode
+from .elemental_list_node import ElementalListNode
 from .elemental_meta_node import ElementalMetaNode
 from .elemental_text_node import ElementalTextNode
 from .elemental_image_node import ElementalImageNode
@@ -22,6 +23,7 @@ __all__ = [
     "UnionMember4",
     "UnionMember5",
     "UnionMember6",
+    "UnionMember7",
 ]
 
 
@@ -63,7 +65,16 @@ class UnionMember5(ElementalQuoteNode, total=False):
     type: Literal["quote"]
 
 
-class UnionMember6(ElementalHTMLNode, total=False):
+class UnionMember6(ElementalListNode, total=False):
+    """Renders an ordered (numbered) or unordered (bulleted) list.
+
+    Each child is a `list-item`. Lists nest up to 5 levels deep.
+    """
+
+    type: Literal["list"]
+
+
+class UnionMember7(ElementalHTMLNode, total=False):
     """Raw HTML string inside an Elemental document.
 
     When rendering a message, this node is turned into output only for the email channel; for other channels it produces no blocks.
@@ -73,5 +84,5 @@ class UnionMember6(ElementalHTMLNode, total=False):
 
 
 ElementalNodeNonChannel: TypeAlias = Union[
-    UnionMember0, UnionMember1, UnionMember2, UnionMember3, UnionMember4, UnionMember5, UnionMember6
+    UnionMember0, UnionMember1, UnionMember2, UnionMember3, UnionMember4, UnionMember5, UnionMember6, UnionMember7
 ]

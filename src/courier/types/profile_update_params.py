@@ -13,12 +13,26 @@ class ProfileUpdateParams(TypedDict, total=False):
     """List of patch operations to apply to the profile."""
 
 
-class Patch(TypedDict, total=False):
+_PatchReservedKeywords = TypedDict(
+    "_PatchReservedKeywords",
+    {
+        "from": str,
+    },
+    total=False,
+)
+
+
+class Patch(_PatchReservedKeywords, total=False):
+    """One JSON Patch (RFC 6902) operation."""
+
     op: Required[str]
-    """The operation to perform."""
+    """The operation to perform: `add`, `remove`, `replace`, `move`, `copy` or `test`."""
 
     path: Required[str]
-    """The JSON path specifying the part of the profile to operate on."""
+    """The JSON Pointer to the part of the profile to operate on, such as `/email`."""
 
-    value: Required[str]
-    """The value for the operation."""
+    value: object
+    """
+    The value for `add`, `replace` and `test`, as any JSON value: a string, number,
+    boolean, object, array or null. `remove`, `move` and `copy` take no value.
+    """
