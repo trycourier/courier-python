@@ -146,7 +146,7 @@ class TestNotifications:
             },
             state="DRAFT",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(NotificationTemplateResponse, notification, path=["response"])
 
@@ -449,7 +449,7 @@ class TestNotifications:
             id="id",
             version="v321669910225",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert notification is None
 
@@ -1167,7 +1167,7 @@ class TestAsyncNotifications:
             },
             state="DRAFT",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(NotificationTemplateResponse, notification, path=["response"])
 
@@ -1470,7 +1470,7 @@ class TestAsyncNotifications:
             id="id",
             version="v321669910225",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert notification is None
 

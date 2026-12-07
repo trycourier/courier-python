@@ -43,7 +43,7 @@ class TestProfiles:
                 "phone_number": "bar",
             },
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(ProfileCreateResponse, profile, path=["response"])
 
@@ -333,7 +333,7 @@ class TestAsyncProfiles:
                 "phone_number": "bar",
             },
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(ProfileCreateResponse, profile, path=["response"])
 

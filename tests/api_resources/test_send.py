@@ -151,7 +151,7 @@ class TestSend:
                 },
             },
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(SendMessageResponse, send, path=["response"])
 
@@ -321,7 +321,7 @@ class TestAsyncSend:
                 },
             },
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(SendMessageResponse, send, path=["response"])
 

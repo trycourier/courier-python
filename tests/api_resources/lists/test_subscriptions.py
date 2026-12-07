@@ -145,7 +145,7 @@ class TestSubscriptions:
                 },
             ],
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert subscription is None
 
@@ -503,7 +503,7 @@ class TestAsyncSubscriptions:
                 },
             ],
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert subscription is None
 

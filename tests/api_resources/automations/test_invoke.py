@@ -60,7 +60,7 @@ class TestInvoke:
             recipient="user-yes",
             template="template",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(AutomationInvokeResponse, invoke, path=["response"])
 
@@ -110,7 +110,7 @@ class TestInvoke:
             profile={"email": "bar"},
             template="template",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(AutomationInvokeResponse, invoke, path=["response"])
 
@@ -200,7 +200,7 @@ class TestAsyncInvoke:
             recipient="user-yes",
             template="template",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(AutomationInvokeResponse, invoke, path=["response"])
 
@@ -250,7 +250,7 @@ class TestAsyncInvoke:
             profile={"email": "bar"},
             template="template",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(AutomationInvokeResponse, invoke, path=["response"])
 

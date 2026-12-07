@@ -73,7 +73,7 @@ class JourneyBatchNode(TypedDict, total=False):
     """ISO 8601 duration.
 
     Quiet window that releases the batch when it elapses with no new contributing
-    events. Must be less than `max_wait_period`.
+    events. Can't be longer than `max_wait_period`.
     """
 
     id: str
