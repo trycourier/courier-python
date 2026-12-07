@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing_extensions import Literal
+from typing_extensions import Literal, Required
 
 from .elemental_list_node import ElementalListNode
 
@@ -15,4 +15,4 @@ class ElementalListNodeWithType(ElementalListNode, total=False):
     Each child is a `list-item`. Lists nest up to 5 levels deep.
     """
 
-    type: Literal["list"]
+    type: Required[Literal["list"]]

@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing_extensions import Literal
+from typing_extensions import Literal, Required
 
 from .elemental_divider_node import ElementalDividerNode
 
@@ -12,4 +12,4 @@ __all__ = ["ElementalDividerNodeWithType"]
 class ElementalDividerNodeWithType(ElementalDividerNode, total=False):
     """Renders a dividing line between elements."""
 
-    type: Literal["divider"]
+    type: Required[Literal["divider"]]

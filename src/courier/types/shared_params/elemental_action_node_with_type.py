@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing_extensions import Literal
+from typing_extensions import Literal, Required
 
 from .elemental_action_node import ElementalActionNode
 
@@ -12,4 +12,4 @@ __all__ = ["ElementalActionNodeWithType"]
 class ElementalActionNodeWithType(ElementalActionNode, total=False):
     """Allows the user to execute an action. Can be a button or a link."""
 
-    type: Literal["action"]
+    type: Required[Literal["action"]]

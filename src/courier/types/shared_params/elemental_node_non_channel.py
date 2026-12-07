@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from typing import Union
-from typing_extensions import Literal, TypeAlias
+from typing_extensions import Literal, Required, TypeAlias
 
 from .elemental_html_node import ElementalHTMLNode
 from .elemental_list_node import ElementalListNode
@@ -30,7 +30,7 @@ __all__ = [
 class UnionMember0(ElementalTextNode, total=False):
     """Represents a body of text to be rendered inside of the notification."""
 
-    type: Literal["text"]
+    type: Required[Literal["text"]]
 
 
 class UnionMember1(ElementalMetaNode, total=False):
@@ -38,31 +38,31 @@ class UnionMember1(ElementalMetaNode, total=False):
     The meta element contains information describing the notification that may  be used by a particular channel or provider. One important field is the title  field which will be used as the title for channels that support it. Unlike other elements, meta does not support `if`. For a conditional subject, use Handlebars in `title`, for example `{{#if data.isUrgent}}Urgent{{else}}Update{{/if}}`.
     """
 
-    type: Literal["meta"]
+    type: Required[Literal["meta"]]
 
 
 class UnionMember2(ElementalImageNode, total=False):
     """Used to embed an image into the notification."""
 
-    type: Literal["image"]
+    type: Required[Literal["image"]]
 
 
 class UnionMember3(ElementalActionNode, total=False):
     """Allows the user to execute an action. Can be a button or a link."""
 
-    type: Literal["action"]
+    type: Required[Literal["action"]]
 
 
 class UnionMember4(ElementalDividerNode, total=False):
     """Renders a dividing line between elements."""
 
-    type: Literal["divider"]
+    type: Required[Literal["divider"]]
 
 
 class UnionMember5(ElementalQuoteNode, total=False):
     """Renders a quote block."""
 
-    type: Literal["quote"]
+    type: Required[Literal["quote"]]
 
 
 class UnionMember6(ElementalListNode, total=False):
@@ -71,7 +71,7 @@ class UnionMember6(ElementalListNode, total=False):
     Each child is a `list-item`. Lists nest up to 5 levels deep.
     """
 
-    type: Literal["list"]
+    type: Required[Literal["list"]]
 
 
 class UnionMember7(ElementalHTMLNode, total=False):
@@ -80,7 +80,7 @@ class UnionMember7(ElementalHTMLNode, total=False):
     When rendering a message, this node is turned into output only for the email channel; for other channels it produces no blocks.
     """
 
-    type: Literal["html"]
+    type: Required[Literal["html"]]
 
 
 ElementalNodeNonChannel: TypeAlias = Union[

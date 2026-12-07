@@ -1,6 +1,6 @@
 # File generated from our OpenAPI spec by Stainless. See CONTRIBUTING.md for details.
 
-from typing import Union, Optional
+from typing import Union
 from typing_extensions import Literal, TypeAlias
 
 from .elemental_html_node import ElementalHTMLNode
@@ -28,7 +28,7 @@ __all__ = [
 class UnionMember0(ElementalTextNode):
     """Represents a body of text to be rendered inside of the notification."""
 
-    type: Optional[Literal["text"]] = None
+    type: Literal["text"]
 
 
 class UnionMember1(ElementalMetaNode):
@@ -36,31 +36,31 @@ class UnionMember1(ElementalMetaNode):
     The meta element contains information describing the notification that may  be used by a particular channel or provider. One important field is the title  field which will be used as the title for channels that support it. Unlike other elements, meta does not support `if`. For a conditional subject, use Handlebars in `title`, for example `{{#if data.isUrgent}}Urgent{{else}}Update{{/if}}`.
     """
 
-    type: Optional[Literal["meta"]] = None
+    type: Literal["meta"]
 
 
 class UnionMember2(ElementalImageNode):
     """Used to embed an image into the notification."""
 
-    type: Optional[Literal["image"]] = None
+    type: Literal["image"]
 
 
 class UnionMember3(ElementalActionNode):
     """Allows the user to execute an action. Can be a button or a link."""
 
-    type: Optional[Literal["action"]] = None
+    type: Literal["action"]
 
 
 class UnionMember4(ElementalDividerNode):
     """Renders a dividing line between elements."""
 
-    type: Optional[Literal["divider"]] = None
+    type: Literal["divider"]
 
 
 class UnionMember5(ElementalQuoteNode):
     """Renders a quote block."""
 
-    type: Optional[Literal["quote"]] = None
+    type: Literal["quote"]
 
 
 class UnionMember6(ElementalListNode):
@@ -69,7 +69,7 @@ class UnionMember6(ElementalListNode):
     Each child is a `list-item`. Lists nest up to 5 levels deep.
     """
 
-    type: Optional[Literal["list"]] = None
+    type: Literal["list"]
 
 
 class UnionMember7(ElementalHTMLNode):
@@ -78,7 +78,7 @@ class UnionMember7(ElementalHTMLNode):
     When rendering a message, this node is turned into output only for the email channel; for other channels it produces no blocks.
     """
 
-    type: Optional[Literal["html"]] = None
+    type: Literal["html"]
 
 
 ElementalNodeNonChannel: TypeAlias = Union[

@@ -32,7 +32,7 @@ class TestNotifications:
             notification={
                 "brand": {"id": "bnd_01kx4mrd0pfzw8wt7pn7p2fzag"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome Email",
@@ -157,7 +157,7 @@ class TestNotifications:
             notification={
                 "brand": {"id": "bnd_01kx4mrd0pfzw8wt7pn7p2fzag"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome Email",
@@ -179,7 +179,7 @@ class TestNotifications:
             notification={
                 "brand": {"id": "bnd_01kx4mrd0pfzw8wt7pn7p2fzag"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome Email",
@@ -493,7 +493,7 @@ class TestNotifications:
         notification = client.notifications.put_content(
             id="id",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         )
@@ -597,7 +597,7 @@ class TestNotifications:
         response = client.notifications.with_raw_response.put_content(
             id="id",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         )
@@ -613,7 +613,7 @@ class TestNotifications:
         with client.notifications.with_streaming_response.put_content(
             id="id",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         ) as response:
@@ -632,7 +632,7 @@ class TestNotifications:
             client.notifications.with_raw_response.put_content(
                 id="",
                 content={
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
             )
@@ -805,7 +805,7 @@ class TestNotifications:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Updated Name",
@@ -930,7 +930,7 @@ class TestNotifications:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Updated Name",
@@ -953,7 +953,7 @@ class TestNotifications:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Updated Name",
@@ -979,7 +979,7 @@ class TestNotifications:
                 notification={
                     "brand": {"id": "id"},
                     "content": {
-                        "elements": [{}],
+                        "elements": [{"type": "channel"}],
                         "version": "2022-01-01",
                     },
                     "name": "Updated Name",
@@ -1053,7 +1053,7 @@ class TestAsyncNotifications:
             notification={
                 "brand": {"id": "bnd_01kx4mrd0pfzw8wt7pn7p2fzag"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome Email",
@@ -1178,7 +1178,7 @@ class TestAsyncNotifications:
             notification={
                 "brand": {"id": "bnd_01kx4mrd0pfzw8wt7pn7p2fzag"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome Email",
@@ -1200,7 +1200,7 @@ class TestAsyncNotifications:
             notification={
                 "brand": {"id": "bnd_01kx4mrd0pfzw8wt7pn7p2fzag"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome Email",
@@ -1514,7 +1514,7 @@ class TestAsyncNotifications:
         notification = await async_client.notifications.put_content(
             id="id",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         )
@@ -1618,7 +1618,7 @@ class TestAsyncNotifications:
         response = await async_client.notifications.with_raw_response.put_content(
             id="id",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         )
@@ -1634,7 +1634,7 @@ class TestAsyncNotifications:
         async with async_client.notifications.with_streaming_response.put_content(
             id="id",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         ) as response:
@@ -1653,7 +1653,7 @@ class TestAsyncNotifications:
             await async_client.notifications.with_raw_response.put_content(
                 id="",
                 content={
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
             )
@@ -1826,7 +1826,7 @@ class TestAsyncNotifications:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Updated Name",
@@ -1951,7 +1951,7 @@ class TestAsyncNotifications:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Updated Name",
@@ -1974,7 +1974,7 @@ class TestAsyncNotifications:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Updated Name",
@@ -2000,7 +2000,7 @@ class TestAsyncNotifications:
                 notification={
                     "brand": {"id": "id"},
                     "content": {
-                        "elements": [{}],
+                        "elements": [{"type": "channel"}],
                         "version": "2022-01-01",
                     },
                     "name": "Updated Name",

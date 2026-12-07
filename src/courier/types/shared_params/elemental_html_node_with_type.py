@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing_extensions import Literal
+from typing_extensions import Literal, Required
 
 from .elemental_html_node import ElementalHTMLNode
 
@@ -15,4 +15,4 @@ class ElementalHTMLNodeWithType(ElementalHTMLNode, total=False):
     When rendering a message, this node is turned into output only for the email channel; for other channels it produces no blocks.
     """
 
-    type: Literal["html"]
+    type: Required[Literal["html"]]
