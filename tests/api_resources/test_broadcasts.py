@@ -331,7 +331,6 @@ class TestBroadcasts:
                 "elements": [
                     {
                         "channels": ["string"],
-                        "if": "if",
                         "loop": "loop",
                         "ref": "ref",
                         "title": "Spring Sale is here",
@@ -891,7 +890,6 @@ class TestAsyncBroadcasts:
                 "elements": [
                     {
                         "channels": ["string"],
-                        "if": "if",
                         "loop": "loop",
                         "ref": "ref",
                         "title": "Spring Sale is here",

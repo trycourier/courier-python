@@ -478,7 +478,6 @@ class TestTemplates:
                         "elements": [
                             {
                                 "channels": ["string"],
-                                "if": "if",
                                 "loop": "loop",
                                 "ref": "ref",
                                 "title": "Welcome!",
@@ -1342,7 +1341,6 @@ class TestAsyncTemplates:
                         "elements": [
                             {
                                 "channels": ["string"],
-                                "if": "if",
                                 "loop": "loop",
                                 "ref": "ref",
                                 "title": "Welcome!",
