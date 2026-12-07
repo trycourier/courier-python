@@ -1,5 +1,19 @@
 # Changelog
 
+## [10.5.0](https://github.com/trycourier/courier-python/compare/v10.4.3...v10.5.0) (2026-12-07)
+
+
+### Features
+
+* **api:** accept automation step conditions, Elemental text runs, typed audience values and JSON Patch values ([#253](https://github.com/trycourier/courier-python/issues/253)) ([0eecf80](https://github.com/trycourier/courier-python/commit/0eecf8006afbc56d17d69f8a3fa114724d7831fd))
+
+
+### Bug Fixes
+
+* **agent-tools:** keep slash ids in one path segment, drop null and empty query values, refuse misplaced arguments ([#249](https://github.com/trycourier/courier-python/issues/249)) ([751107b](https://github.com/trycourier/courier-python/commit/751107bbb43cf017e1f5a429f75740dc2000879f))
+* **api:** drop `if` from ElementalMetaNode [C-23114] ([#251](https://github.com/trycourier/courier-python/issues/251)) ([192fbc5](https://github.com/trycourier/courier-python/commit/192fbc5ac7d683236290ecb79bca20bf8fdd706e))
+* **api:** tenant template published_at is null for a never-published draft [C-23174] ([#252](https://github.com/trycourier/courier-python/issues/252)) ([82087ed](https://github.com/trycourier/courier-python/commit/82087edd9e6ca5843acca05dea0e45f6c9e31cde))
+
 ## [10.4.3](https://github.com/trycourier/courier-python/compare/v10.4.2...v10.4.3) (2026-12-03)
 
 
