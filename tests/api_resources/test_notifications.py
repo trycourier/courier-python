@@ -60,7 +60,6 @@ class TestNotifications:
                             "elements": [
                                 {
                                     "channels": ["string"],
-                                    "if": "if",
                                     "loop": "loop",
                                     "ref": "ref",
                                     "title": "Welcome!",
@@ -478,7 +477,6 @@ class TestNotifications:
                         "elements": [
                             {
                                 "channels": ["string"],
-                                "if": "if",
                                 "loop": "loop",
                                 "ref": "ref",
                                 "title": "Welcome!",
@@ -760,7 +758,6 @@ class TestNotifications:
                             "elements": [
                                 {
                                     "channels": ["string"],
-                                    "if": "if",
                                     "loop": "loop",
                                     "ref": "ref",
                                     "title": "Updated",
@@ -970,7 +967,6 @@ class TestAsyncNotifications:
                             "elements": [
                                 {
                                     "channels": ["string"],
-                                    "if": "if",
                                     "loop": "loop",
                                     "ref": "ref",
                                     "title": "Welcome!",
@@ -1388,7 +1384,6 @@ class TestAsyncNotifications:
                         "elements": [
                             {
                                 "channels": ["string"],
-                                "if": "if",
                                 "loop": "loop",
                                 "ref": "ref",
                                 "title": "Welcome!",
@@ -1670,7 +1665,6 @@ class TestAsyncNotifications:
                             "elements": [
                                 {
                                     "channels": ["string"],
-                                    "if": "if",
                                     "loop": "loop",
                                     "ref": "ref",
                                     "title": "Updated",
