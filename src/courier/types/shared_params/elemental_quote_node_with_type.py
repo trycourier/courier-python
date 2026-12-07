@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing_extensions import Literal
+from typing_extensions import Literal, Required
 
 from .elemental_quote_node import ElementalQuoteNode
 
@@ -12,4 +12,4 @@ __all__ = ["ElementalQuoteNodeWithType"]
 class ElementalQuoteNodeWithType(ElementalQuoteNode, total=False):
     """Renders a quote block."""
 
-    type: Literal["quote"]
+    type: Required[Literal["quote"]]

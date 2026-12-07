@@ -32,7 +32,7 @@ class TestTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome email",
@@ -146,7 +146,7 @@ class TestTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome email",
@@ -169,7 +169,7 @@ class TestTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome email",
@@ -195,7 +195,7 @@ class TestTemplates:
                 notification={
                     "brand": {"id": "id"},
                     "content": {
-                        "elements": [{}],
+                        "elements": [{"type": "channel"}],
                         "version": "2022-01-01",
                     },
                     "name": "Welcome email",
@@ -493,7 +493,7 @@ class TestTemplates:
             notification_id="x",
             template_id="x",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         )
@@ -599,7 +599,7 @@ class TestTemplates:
             notification_id="x",
             template_id="x",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         )
@@ -616,7 +616,7 @@ class TestTemplates:
             notification_id="x",
             template_id="x",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         ) as response:
@@ -636,7 +636,7 @@ class TestTemplates:
                 notification_id="x",
                 template_id="",
                 content={
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
             )
@@ -646,7 +646,7 @@ class TestTemplates:
                 notification_id="",
                 template_id="x",
                 content={
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
             )
@@ -761,7 +761,7 @@ class TestTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "text"}],
                     "version": "2022-01-01",
                 },
                 "name": "name",
@@ -847,7 +847,7 @@ class TestTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "text"}],
                     "version": "2022-01-01",
                 },
                 "name": "name",
@@ -870,7 +870,7 @@ class TestTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "text"}],
                     "version": "2022-01-01",
                 },
                 "name": "name",
@@ -896,7 +896,7 @@ class TestTemplates:
                 notification={
                     "brand": {"id": "id"},
                     "content": {
-                        "elements": [{}],
+                        "elements": [{"type": "text"}],
                         "version": "2022-01-01",
                     },
                     "name": "name",
@@ -912,7 +912,7 @@ class TestTemplates:
                 notification={
                     "brand": {"id": "id"},
                     "content": {
-                        "elements": [{}],
+                        "elements": [{"type": "text"}],
                         "version": "2022-01-01",
                     },
                     "name": "name",
@@ -998,7 +998,7 @@ class TestAsyncTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome email",
@@ -1112,7 +1112,7 @@ class TestAsyncTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome email",
@@ -1135,7 +1135,7 @@ class TestAsyncTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
                 "name": "Welcome email",
@@ -1161,7 +1161,7 @@ class TestAsyncTemplates:
                 notification={
                     "brand": {"id": "id"},
                     "content": {
-                        "elements": [{}],
+                        "elements": [{"type": "channel"}],
                         "version": "2022-01-01",
                     },
                     "name": "Welcome email",
@@ -1459,7 +1459,7 @@ class TestAsyncTemplates:
             notification_id="x",
             template_id="x",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         )
@@ -1565,7 +1565,7 @@ class TestAsyncTemplates:
             notification_id="x",
             template_id="x",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         )
@@ -1582,7 +1582,7 @@ class TestAsyncTemplates:
             notification_id="x",
             template_id="x",
             content={
-                "elements": [{}],
+                "elements": [{"type": "channel"}],
                 "version": "2022-01-01",
             },
         ) as response:
@@ -1602,7 +1602,7 @@ class TestAsyncTemplates:
                 notification_id="x",
                 template_id="",
                 content={
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
             )
@@ -1612,7 +1612,7 @@ class TestAsyncTemplates:
                 notification_id="",
                 template_id="x",
                 content={
-                    "elements": [{}],
+                    "elements": [{"type": "channel"}],
                     "version": "2022-01-01",
                 },
             )
@@ -1727,7 +1727,7 @@ class TestAsyncTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "text"}],
                     "version": "2022-01-01",
                 },
                 "name": "name",
@@ -1813,7 +1813,7 @@ class TestAsyncTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "text"}],
                     "version": "2022-01-01",
                 },
                 "name": "name",
@@ -1836,7 +1836,7 @@ class TestAsyncTemplates:
             notification={
                 "brand": {"id": "id"},
                 "content": {
-                    "elements": [{}],
+                    "elements": [{"type": "text"}],
                     "version": "2022-01-01",
                 },
                 "name": "name",
@@ -1862,7 +1862,7 @@ class TestAsyncTemplates:
                 notification={
                     "brand": {"id": "id"},
                     "content": {
-                        "elements": [{}],
+                        "elements": [{"type": "text"}],
                         "version": "2022-01-01",
                     },
                     "name": "name",
@@ -1878,7 +1878,7 @@ class TestAsyncTemplates:
                 notification={
                     "brand": {"id": "id"},
                     "content": {
-                        "elements": [{}],
+                        "elements": [{"type": "text"}],
                         "version": "2022-01-01",
                     },
                     "name": "name",

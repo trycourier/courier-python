@@ -316,7 +316,7 @@ class TestBroadcasts:
         broadcast = client.broadcasts.put_content(
             broadcast_id="broadcastId",
             content={
-                "elements": [{}, {}],
+                "elements": [{"type": "meta"}, {"type": "text"}],
                 "version": "2022-01-01",
             },
         )
@@ -395,7 +395,7 @@ class TestBroadcasts:
         response = client.broadcasts.with_raw_response.put_content(
             broadcast_id="broadcastId",
             content={
-                "elements": [{}, {}],
+                "elements": [{"type": "meta"}, {"type": "text"}],
                 "version": "2022-01-01",
             },
         )
@@ -411,7 +411,7 @@ class TestBroadcasts:
         with client.broadcasts.with_streaming_response.put_content(
             broadcast_id="broadcastId",
             content={
-                "elements": [{}, {}],
+                "elements": [{"type": "meta"}, {"type": "text"}],
                 "version": "2022-01-01",
             },
         ) as response:
@@ -430,7 +430,7 @@ class TestBroadcasts:
             client.broadcasts.with_raw_response.put_content(
                 broadcast_id="",
                 content={
-                    "elements": [{}, {}],
+                    "elements": [{"type": "meta"}, {"type": "text"}],
                     "version": "2022-01-01",
                 },
             )
@@ -902,7 +902,7 @@ class TestAsyncBroadcasts:
         broadcast = await async_client.broadcasts.put_content(
             broadcast_id="broadcastId",
             content={
-                "elements": [{}, {}],
+                "elements": [{"type": "meta"}, {"type": "text"}],
                 "version": "2022-01-01",
             },
         )
@@ -981,7 +981,7 @@ class TestAsyncBroadcasts:
         response = await async_client.broadcasts.with_raw_response.put_content(
             broadcast_id="broadcastId",
             content={
-                "elements": [{}, {}],
+                "elements": [{"type": "meta"}, {"type": "text"}],
                 "version": "2022-01-01",
             },
         )
@@ -997,7 +997,7 @@ class TestAsyncBroadcasts:
         async with async_client.broadcasts.with_streaming_response.put_content(
             broadcast_id="broadcastId",
             content={
-                "elements": [{}, {}],
+                "elements": [{"type": "meta"}, {"type": "text"}],
                 "version": "2022-01-01",
             },
         ) as response:
@@ -1016,7 +1016,7 @@ class TestAsyncBroadcasts:
             await async_client.broadcasts.with_raw_response.put_content(
                 broadcast_id="",
                 content={
-                    "elements": [{}, {}],
+                    "elements": [{"type": "meta"}, {"type": "text"}],
                     "version": "2022-01-01",
                 },
             )
