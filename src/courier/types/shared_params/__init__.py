@@ -13,6 +13,7 @@ from .pagerduty import Pagerduty as Pagerduty
 from .preference import Preference as Preference
 from .text_style import TextStyle as TextStyle
 from .list_filter import ListFilter as ListFilter
+from .filter_value import FilterValue as FilterValue
 from .filter_config import FilterConfig as FilterConfig
 from .elemental_node import ElementalNode as ElementalNode
 from .list_recipient import ListRecipient as ListRecipient
@@ -35,6 +36,7 @@ from .channel_preference import ChannelPreference as ChannelPreference
 from .ms_teams_recipient import MsTeamsRecipient as MsTeamsRecipient
 from .elemental_base_node import ElementalBaseNode as ElementalBaseNode
 from .elemental_html_node import ElementalHTMLNode as ElementalHTMLNode
+from .elemental_list_node import ElementalListNode as ElementalListNode
 from .elemental_meta_node import ElementalMetaNode as ElementalMetaNode
 from .elemental_text_node import ElementalTextNode as ElementalTextNode
 from .pagerduty_recipient import PagerdutyRecipient as PagerdutyRecipient
@@ -50,16 +52,19 @@ from .audience_filter_config import AudienceFilterConfig as AudienceFilterConfig
 from .channel_classification import ChannelClassification as ChannelClassification
 from .elemental_channel_node import ElementalChannelNode as ElementalChannelNode
 from .elemental_divider_node import ElementalDividerNode as ElementalDividerNode
+from .elemental_text_content import ElementalTextContent as ElementalTextContent
 from .list_pattern_recipient import ListPatternRecipient as ListPatternRecipient
 from .message_providers_type import MessageProvidersType as MessageProvidersType
 from .send_to_ms_teams_email import SendToMsTeamsEmail as SendToMsTeamsEmail
 from .webhook_authentication import WebhookAuthentication as WebhookAuthentication
 from .elemental_content_sugar import ElementalContentSugar as ElementalContentSugar
 from .message_routing_channel import MessageRoutingChannel as MessageRoutingChannel
+from .elemental_list_item_node import ElementalListItemNode as ElementalListItemNode
 from .send_to_ms_teams_user_id import SendToMsTeamsUserID as SendToMsTeamsUserID
 from .elemental_node_non_channel import ElementalNodeNonChannel as ElementalNodeNonChannel
 from .send_to_ms_teams_channel_id import SendToMsTeamsChannelID as SendToMsTeamsChannelID
 from .elemental_html_node_with_type import ElementalHTMLNodeWithType as ElementalHTMLNodeWithType
+from .elemental_list_node_with_type import ElementalListNodeWithType as ElementalListNodeWithType
 from .elemental_meta_node_with_type import ElementalMetaNodeWithType as ElementalMetaNodeWithType
 from .elemental_text_node_with_type import ElementalTextNodeWithType as ElementalTextNodeWithType
 from .send_to_ms_teams_channel_name import SendToMsTeamsChannelName as SendToMsTeamsChannelName

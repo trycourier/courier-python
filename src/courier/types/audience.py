@@ -26,7 +26,8 @@ class Audience(BaseModel):
 
     filter: Optional["AudienceFilterConfig"] = None
     """
-    Filter configuration for audience membership containing an array of filter rules
+    The audience's filter: a group of rules (`operator` and `filters`), or a single
+    condition (`operator`, `path` and `value`).
     """
 
     operator: Optional[Literal["AND", "OR"]] = None

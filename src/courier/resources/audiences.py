@@ -108,7 +108,8 @@ class AudiencesResource(SyncAPIResource):
         Args:
           description: A description of the audience
 
-          filter: Filter configuration for audience membership containing an array of filter rules
+          filter: The audience's filter: a group of rules (`operator` and `filters`), or a single
+              condition (`operator`, `path` and `value`).
 
           name: The name of the audience
 
@@ -340,7 +341,8 @@ class AsyncAudiencesResource(AsyncAPIResource):
         Args:
           description: A description of the audience
 
-          filter: Filter configuration for audience membership containing an array of filter rules
+          filter: The audience's filter: a group of rules (`operator` and `filters`), or a single
+              condition (`operator`, `path` and `value`).
 
           name: The name of the audience
 

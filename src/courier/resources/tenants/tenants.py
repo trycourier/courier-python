@@ -132,6 +132,9 @@ class TenantsResource(SyncAPIResource):
         Creates or replaces a tenant from a name, parent, brand, properties, and default
         preferences supplied in the request body.
 
+        This replaces the whole tenant: a field left out of the body is cleared. To
+        change one field, retrieve the tenant first and send it back with your change.
+
         Args:
           name: Name of the tenant.
 
@@ -403,6 +406,9 @@ class AsyncTenantsResource(AsyncAPIResource):
         """
         Creates or replaces a tenant from a name, parent, brand, properties, and default
         preferences supplied in the request body.
+
+        This replaces the whole tenant: a field left out of the body is cleared. To
+        change one field, retrieve the tenant first and send it back with your change.
 
         Args:
           name: Name of the tenant.

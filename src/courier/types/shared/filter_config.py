@@ -5,6 +5,7 @@ from __future__ import annotations
 from typing import List, Optional
 
 from ..._models import BaseModel
+from .filter_value import FilterValue
 
 __all__ = ["FilterConfig"]
 
@@ -34,8 +35,10 @@ class FilterConfig(BaseModel):
     Required for single filter conditions, not used for nested filter groups.
     """
 
-    value: Optional[str] = None
-    """The value to compare against.
+    value: Optional[FilterValue] = None
+    """The value to compare against: a string, number or boolean.
 
-    Required for single filter conditions, not used for nested filter groups.
+    Send numbers and booleans as JSON numbers and booleans, because `EQ` compares
+    types too, so `"true"` doesn't match `true`. Required for single filter
+    conditions, not used for nested filter groups.
     """

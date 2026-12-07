@@ -88,6 +88,8 @@ class TestAudiences:
                     }
                 ],
                 "operator": "AND",
+                "path": "path",
+                "value": "string",
             },
             name="Engaged US Users",
             operator="AND",
@@ -329,6 +331,8 @@ class TestAsyncAudiences:
                     }
                 ],
                 "operator": "AND",
+                "path": "path",
+                "value": "string",
             },
             name="Engaged US Users",
             operator="AND",

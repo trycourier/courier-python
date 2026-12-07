@@ -5,6 +5,8 @@ from __future__ import annotations
 from typing import Iterable
 from typing_extensions import Required, TypedDict
 
+from .filter_value import FilterValue
+
 __all__ = ["FilterConfig"]
 
 
@@ -33,8 +35,10 @@ class FilterConfig(TypedDict, total=False):
     Required for single filter conditions, not used for nested filter groups.
     """
 
-    value: str
-    """The value to compare against.
+    value: FilterValue
+    """The value to compare against: a string, number or boolean.
 
-    Required for single filter conditions, not used for nested filter groups.
+    Send numbers and booleans as JSON numbers and booleans, because `EQ` compares
+    types too, so `"true"` doesn't match `true`. Required for single filter
+    conditions, not used for nested filter groups.
     """

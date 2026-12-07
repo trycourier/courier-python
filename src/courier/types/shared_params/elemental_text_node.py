@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
-from typing import Optional
+from typing import Iterable, Optional
 from typing_extensions import Literal
 
 from .locales import Locales
 from ..shared.text_style import TextStyle
 from .elemental_base_node import ElementalBaseNode
+from .elemental_text_content import ElementalTextContent
 
 __all__ = ["ElementalTextNode"]
 
@@ -28,6 +29,13 @@ class ElementalTextNode(ElementalBaseNode, total=False):
     """The text content displayed in the notification.
 
     Either this field must be specified, or the elements field
+    """
+
+    elements: Optional[Iterable[ElementalTextContent]]
+    """The text as inline runs (string, link and img), each with its own styling.
+
+    Set this, `content`, or both. When both are set, Courier uses `elements` and
+    ignores `content`.
     """
 
     font_size: Optional[str]

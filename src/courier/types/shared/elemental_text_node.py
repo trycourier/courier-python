@@ -1,11 +1,12 @@
 # File generated from our OpenAPI spec by Stainless. See CONTRIBUTING.md for details.
 
-from typing import Optional
+from typing import List, Optional
 from typing_extensions import Literal
 
 from .locales import Locales
 from .text_style import TextStyle
 from .elemental_base_node import ElementalBaseNode
+from .elemental_text_content import ElementalTextContent
 
 __all__ = ["ElementalTextNode"]
 
@@ -26,6 +27,13 @@ class ElementalTextNode(ElementalBaseNode):
     """The text content displayed in the notification.
 
     Either this field must be specified, or the elements field
+    """
+
+    elements: Optional[List[ElementalTextContent]] = None
+    """The text as inline runs (string, link and img), each with its own styling.
+
+    Set this, `content`, or both. When both are set, Courier uses `elements` and
+    ignores `content`.
     """
 
     font_size: Optional[str] = None
