@@ -133,7 +133,7 @@ class TestTemplates:
             provider_key="x",
             state="state",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(JourneyTemplateGetResponse, template, path=["response"])
 
@@ -439,7 +439,7 @@ class TestTemplates:
             template_id="x",
             version="v321669910225",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert template is None
 
@@ -1099,7 +1099,7 @@ class TestAsyncTemplates:
             provider_key="x",
             state="state",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(JourneyTemplateGetResponse, template, path=["response"])
 
@@ -1405,7 +1405,7 @@ class TestAsyncTemplates:
             template_id="x",
             version="v321669910225",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert template is None
 

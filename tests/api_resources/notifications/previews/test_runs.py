@@ -40,7 +40,7 @@ class TestRuns:
             locale="locale",
             template_version="draft",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(PreviewRun, run, path=["response"])
 
@@ -207,7 +207,7 @@ class TestAsyncRuns:
             locale="locale",
             template_version="draft",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(PreviewRun, run, path=["response"])
 

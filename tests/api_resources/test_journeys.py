@@ -116,7 +116,7 @@ class TestJourneys:
             enabled=True,
             state="DRAFT",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(JourneyResponse, journey, path=["response"])
 
@@ -312,7 +312,7 @@ class TestJourneys:
         journey = client.journeys.cancel(
             cancelation_token="x",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(CancelJourneyResponse, journey, path=["response"])
 
@@ -356,7 +356,7 @@ class TestJourneys:
         journey = client.journeys.cancel(
             run_id="x",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(CancelJourneyResponse, journey, path=["response"])
 
@@ -406,7 +406,7 @@ class TestJourneys:
             profile={"foo": "bar"},
             user_id="user-123",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(JourneysInvokeResponse, journey, path=["response"])
 
@@ -501,7 +501,7 @@ class TestJourneys:
             template_id="x",
             version="v321669910225",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(JourneyResponse, journey, path=["response"])
 
@@ -729,7 +729,7 @@ class TestAsyncJourneys:
             enabled=True,
             state="DRAFT",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(JourneyResponse, journey, path=["response"])
 
@@ -925,7 +925,7 @@ class TestAsyncJourneys:
         journey = await async_client.journeys.cancel(
             cancelation_token="x",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(CancelJourneyResponse, journey, path=["response"])
 
@@ -969,7 +969,7 @@ class TestAsyncJourneys:
         journey = await async_client.journeys.cancel(
             run_id="x",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(CancelJourneyResponse, journey, path=["response"])
 
@@ -1019,7 +1019,7 @@ class TestAsyncJourneys:
             profile={"foo": "bar"},
             user_id="user-123",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(JourneysInvokeResponse, journey, path=["response"])
 
@@ -1114,7 +1114,7 @@ class TestAsyncJourneys:
             template_id="x",
             version="v321669910225",
             idempotency_key="order-ORD-456-user-123",
-            x_idempotency_expiration="1785312000",
+            x_idempotency_expiration="604800",
         )
         assert_matches_type(JourneyResponse, journey, path=["response"])
 
