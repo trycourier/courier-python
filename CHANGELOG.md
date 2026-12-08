@@ -1,5 +1,18 @@
 # Changelog
 
+## [10.5.1](https://github.com/trycourier/courier-python/compare/v10.5.0...v10.5.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **api:** require type on every Elemental node in requests ([#256](https://github.com/trycourier/courier-python/issues/256)) ([3aaddae](https://github.com/trycourier/courier-python/commit/3aaddaefccfb0333b537e5d21128d31d52ed6339))
+
+
+### Documentation
+
+* **api:** correct wait_period and x-idempotency-expiration descriptions ([#257](https://github.com/trycourier/courier-python/issues/257)) ([c905170](https://github.com/trycourier/courier-python/commit/c9051704d8128ceee770945551a6d840ba4902a3))
+* **api:** re-adding a list subscriber keeps their preferences ([#254](https://github.com/trycourier/courier-python/issues/254)) ([1051431](https://github.com/trycourier/courier-python/commit/105143106100d1468cdc057fd8cf0f5075caa840))
+
 ## [10.5.0](https://github.com/trycourier/courier-python/compare/v10.4.3...v10.5.0) (2026-12-07)
 
 
