@@ -16,7 +16,7 @@ __all__ = ["ElementalTextNode"]
 class ElementalTextNode(ElementalBaseNode, total=False):
     """Represents a body of text to be rendered inside of the notification."""
 
-    align: Literal["left", "center", "right"]
+    align: Literal["left", "center", "right", "full"]
     """Text alignment."""
 
     background_color: Optional[str]
