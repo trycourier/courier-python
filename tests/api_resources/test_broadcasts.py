@@ -342,8 +342,9 @@ class TestBroadcasts:
                         "loop": "loop",
                         "ref": "ref",
                         "align": "left",
-                        "bold": "bold",
-                        "color": "color",
+                        "background_color": "background_color",
+                        "border_color": "border_color",
+                        "border_size": "border_size",
                         "content": "Hello! Check out our spring sale.",
                         "elements": [
                             {
@@ -365,7 +366,6 @@ class TestBroadcasts:
                         ],
                         "font_size": "font_size",
                         "format": "markdown",
-                        "italic": "italic",
                         "line_height": "line_height",
                         "locales": {
                             "foo": {
@@ -377,9 +377,8 @@ class TestBroadcasts:
                                 "title": "title",
                             }
                         },
-                        "strikethrough": "strikethrough",
+                        "padding": "padding",
                         "text_style": "text",
-                        "underline": "underline",
                         "type": "text",
                     },
                 ],
@@ -928,8 +927,9 @@ class TestAsyncBroadcasts:
                         "loop": "loop",
                         "ref": "ref",
                         "align": "left",
-                        "bold": "bold",
-                        "color": "color",
+                        "background_color": "background_color",
+                        "border_color": "border_color",
+                        "border_size": "border_size",
                         "content": "Hello! Check out our spring sale.",
                         "elements": [
                             {
@@ -951,7 +951,6 @@ class TestAsyncBroadcasts:
                         ],
                         "font_size": "font_size",
                         "format": "markdown",
-                        "italic": "italic",
                         "line_height": "line_height",
                         "locales": {
                             "foo": {
@@ -963,9 +962,8 @@ class TestAsyncBroadcasts:
                                 "title": "title",
                             }
                         },
-                        "strikethrough": "strikethrough",
+                        "padding": "padding",
                         "text_style": "text",
-                        "underline": "underline",
                         "type": "text",
                     },
                 ],

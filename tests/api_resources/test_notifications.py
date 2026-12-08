@@ -71,8 +71,9 @@ class TestNotifications:
                                     "loop": "loop",
                                     "ref": "ref",
                                     "align": "left",
-                                    "bold": "bold",
-                                    "color": "color",
+                                    "background_color": "background_color",
+                                    "border_color": "border_color",
+                                    "border_size": "border_size",
                                     "content": "Hello {{data.name}}.",
                                     "elements": [
                                         {
@@ -94,7 +95,6 @@ class TestNotifications:
                                     ],
                                     "font_size": "font_size",
                                     "format": "markdown",
-                                    "italic": "italic",
                                     "line_height": "line_height",
                                     "locales": {
                                         "foo": {
@@ -106,9 +106,8 @@ class TestNotifications:
                                             "title": "title",
                                         }
                                     },
-                                    "strikethrough": "strikethrough",
+                                    "padding": "padding",
                                     "text_style": "text",
-                                    "underline": "underline",
                                     "type": "text",
                                 },
                             ],
@@ -259,6 +258,7 @@ class TestNotifications:
         notification = client.notifications.list(
             cursor="cursor",
             event_id="event_id",
+            limit=1,
             notes=True,
             tags="tags",
         )
@@ -526,8 +526,9 @@ class TestNotifications:
                                 "loop": "loop",
                                 "ref": "ref",
                                 "align": "left",
-                                "bold": "bold",
-                                "color": "color",
+                                "background_color": "background_color",
+                                "border_color": "border_color",
+                                "border_size": "border_size",
                                 "content": "Hello {{data.name}}.",
                                 "elements": [
                                     {
@@ -549,7 +550,6 @@ class TestNotifications:
                                 ],
                                 "font_size": "font_size",
                                 "format": "markdown",
-                                "italic": "italic",
                                 "line_height": "line_height",
                                 "locales": {
                                     "foo": {
@@ -561,9 +561,8 @@ class TestNotifications:
                                         "title": "title",
                                     }
                                 },
-                                "strikethrough": "strikethrough",
+                                "padding": "padding",
                                 "text_style": "text",
-                                "underline": "underline",
                                 "type": "text",
                             },
                         ],
@@ -845,8 +844,9 @@ class TestNotifications:
                                     "loop": "loop",
                                     "ref": "ref",
                                     "align": "left",
-                                    "bold": "bold",
-                                    "color": "color",
+                                    "background_color": "background_color",
+                                    "border_color": "border_color",
+                                    "border_size": "border_size",
                                     "content": "Updated content.",
                                     "elements": [
                                         {
@@ -868,7 +868,6 @@ class TestNotifications:
                                     ],
                                     "font_size": "font_size",
                                     "format": "markdown",
-                                    "italic": "italic",
                                     "line_height": "line_height",
                                     "locales": {
                                         "foo": {
@@ -880,9 +879,8 @@ class TestNotifications:
                                             "title": "title",
                                         }
                                     },
-                                    "strikethrough": "strikethrough",
+                                    "padding": "padding",
                                     "text_style": "text",
-                                    "underline": "underline",
                                     "type": "text",
                                 },
                             ],
@@ -1092,8 +1090,9 @@ class TestAsyncNotifications:
                                     "loop": "loop",
                                     "ref": "ref",
                                     "align": "left",
-                                    "bold": "bold",
-                                    "color": "color",
+                                    "background_color": "background_color",
+                                    "border_color": "border_color",
+                                    "border_size": "border_size",
                                     "content": "Hello {{data.name}}.",
                                     "elements": [
                                         {
@@ -1115,7 +1114,6 @@ class TestAsyncNotifications:
                                     ],
                                     "font_size": "font_size",
                                     "format": "markdown",
-                                    "italic": "italic",
                                     "line_height": "line_height",
                                     "locales": {
                                         "foo": {
@@ -1127,9 +1125,8 @@ class TestAsyncNotifications:
                                             "title": "title",
                                         }
                                     },
-                                    "strikethrough": "strikethrough",
+                                    "padding": "padding",
                                     "text_style": "text",
-                                    "underline": "underline",
                                     "type": "text",
                                 },
                             ],
@@ -1280,6 +1277,7 @@ class TestAsyncNotifications:
         notification = await async_client.notifications.list(
             cursor="cursor",
             event_id="event_id",
+            limit=1,
             notes=True,
             tags="tags",
         )
@@ -1547,8 +1545,9 @@ class TestAsyncNotifications:
                                 "loop": "loop",
                                 "ref": "ref",
                                 "align": "left",
-                                "bold": "bold",
-                                "color": "color",
+                                "background_color": "background_color",
+                                "border_color": "border_color",
+                                "border_size": "border_size",
                                 "content": "Hello {{data.name}}.",
                                 "elements": [
                                     {
@@ -1570,7 +1569,6 @@ class TestAsyncNotifications:
                                 ],
                                 "font_size": "font_size",
                                 "format": "markdown",
-                                "italic": "italic",
                                 "line_height": "line_height",
                                 "locales": {
                                     "foo": {
@@ -1582,9 +1580,8 @@ class TestAsyncNotifications:
                                         "title": "title",
                                     }
                                 },
-                                "strikethrough": "strikethrough",
+                                "padding": "padding",
                                 "text_style": "text",
-                                "underline": "underline",
                                 "type": "text",
                             },
                         ],
@@ -1866,8 +1863,9 @@ class TestAsyncNotifications:
                                     "loop": "loop",
                                     "ref": "ref",
                                     "align": "left",
-                                    "bold": "bold",
-                                    "color": "color",
+                                    "background_color": "background_color",
+                                    "border_color": "border_color",
+                                    "border_size": "border_size",
                                     "content": "Updated content.",
                                     "elements": [
                                         {
@@ -1889,7 +1887,6 @@ class TestAsyncNotifications:
                                     ],
                                     "font_size": "font_size",
                                     "format": "markdown",
-                                    "italic": "italic",
                                     "line_height": "line_height",
                                     "locales": {
                                         "foo": {
@@ -1901,9 +1898,8 @@ class TestAsyncNotifications:
                                             "title": "title",
                                         }
                                     },
-                                    "strikethrough": "strikethrough",
+                                    "padding": "padding",
                                     "text_style": "text",
-                                    "underline": "underline",
                                     "type": "text",
                                 },
                             ],

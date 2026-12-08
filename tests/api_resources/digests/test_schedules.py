@@ -31,7 +31,7 @@ class TestSchedules:
         schedule = client.digests.schedules.list_instances(
             schedule_id="schedule_id",
             cursor="cursor",
-            limit=100,
+            limit=1,
         )
         assert_matches_type(DigestInstanceListResponse, schedule, path=["response"])
 
@@ -131,7 +131,7 @@ class TestAsyncSchedules:
         schedule = await async_client.digests.schedules.list_instances(
             schedule_id="schedule_id",
             cursor="cursor",
-            limit=100,
+            limit=1,
         )
         assert_matches_type(DigestInstanceListResponse, schedule, path=["response"])
 

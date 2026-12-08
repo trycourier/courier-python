@@ -6,4 +6,4 @@ from typing_extensions import Literal, TypeAlias
 
 __all__ = ["TextStyle"]
 
-TextStyle: TypeAlias = Literal["text", "h1", "h2", "subtext"]
+TextStyle: TypeAlias = Literal["text", "h1", "h2", "h3", "subtext"]

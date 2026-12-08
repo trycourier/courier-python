@@ -10,4 +10,7 @@ __all__ = ["MessageContext"]
 
 class MessageContext(TypedDict, total=False):
     tenant_id: Optional[str]
-    """Tenant id used to load brand/default preferences/context."""
+    """Tenant id used to load brand/default preferences/context.
+
+    Also selects the tenant whose template a `tenant/<template_id>` send renders.
+    """

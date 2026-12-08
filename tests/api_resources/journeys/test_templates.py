@@ -65,8 +65,9 @@ class TestTemplates:
                                     "loop": "loop",
                                     "ref": "ref",
                                     "align": "left",
-                                    "bold": "bold",
-                                    "color": "color",
+                                    "background_color": "background_color",
+                                    "border_color": "border_color",
+                                    "border_size": "border_size",
                                     "content": "Welcome!",
                                     "elements": [
                                         {
@@ -88,7 +89,6 @@ class TestTemplates:
                                     ],
                                     "font_size": "font_size",
                                     "format": "markdown",
-                                    "italic": "italic",
                                     "line_height": "line_height",
                                     "locales": {
                                         "foo": {
@@ -100,9 +100,8 @@ class TestTemplates:
                                             "title": "title",
                                         }
                                     },
-                                    "strikethrough": "strikethrough",
+                                    "padding": "padding",
                                     "text_style": "text",
-                                    "underline": "underline",
                                     "type": "text",
                                 }
                             ],
@@ -527,8 +526,9 @@ class TestTemplates:
                                 "loop": "loop",
                                 "ref": "ref",
                                 "align": "left",
-                                "bold": "bold",
-                                "color": "color",
+                                "background_color": "background_color",
+                                "border_color": "border_color",
+                                "border_size": "border_size",
                                 "content": "Hello {{data.name}}.",
                                 "elements": [
                                     {
@@ -550,7 +550,6 @@ class TestTemplates:
                                 ],
                                 "font_size": "font_size",
                                 "format": "markdown",
-                                "italic": "italic",
                                 "line_height": "line_height",
                                 "locales": {
                                     "foo": {
@@ -562,9 +561,8 @@ class TestTemplates:
                                         "title": "title",
                                     }
                                 },
-                                "strikethrough": "strikethrough",
+                                "padding": "padding",
                                 "text_style": "text",
-                                "underline": "underline",
                                 "type": "text",
                             },
                         ],
@@ -787,8 +785,9 @@ class TestTemplates:
                             "loop": "loop",
                             "ref": "ref",
                             "align": "left",
-                            "bold": "bold",
-                            "color": "color",
+                            "background_color": "background_color",
+                            "border_color": "border_color",
+                            "border_size": "border_size",
                             "content": "content",
                             "elements": [
                                 {
@@ -810,7 +809,6 @@ class TestTemplates:
                             ],
                             "font_size": "font_size",
                             "format": "markdown",
-                            "italic": "italic",
                             "line_height": "line_height",
                             "locales": {
                                 "foo": {
@@ -822,9 +820,8 @@ class TestTemplates:
                                     "title": "title",
                                 }
                             },
-                            "strikethrough": "strikethrough",
+                            "padding": "padding",
                             "text_style": "text",
-                            "underline": "underline",
                             "type": "text",
                         }
                     ],
@@ -1031,8 +1028,9 @@ class TestAsyncTemplates:
                                     "loop": "loop",
                                     "ref": "ref",
                                     "align": "left",
-                                    "bold": "bold",
-                                    "color": "color",
+                                    "background_color": "background_color",
+                                    "border_color": "border_color",
+                                    "border_size": "border_size",
                                     "content": "Welcome!",
                                     "elements": [
                                         {
@@ -1054,7 +1052,6 @@ class TestAsyncTemplates:
                                     ],
                                     "font_size": "font_size",
                                     "format": "markdown",
-                                    "italic": "italic",
                                     "line_height": "line_height",
                                     "locales": {
                                         "foo": {
@@ -1066,9 +1063,8 @@ class TestAsyncTemplates:
                                             "title": "title",
                                         }
                                     },
-                                    "strikethrough": "strikethrough",
+                                    "padding": "padding",
                                     "text_style": "text",
-                                    "underline": "underline",
                                     "type": "text",
                                 }
                             ],
@@ -1493,8 +1489,9 @@ class TestAsyncTemplates:
                                 "loop": "loop",
                                 "ref": "ref",
                                 "align": "left",
-                                "bold": "bold",
-                                "color": "color",
+                                "background_color": "background_color",
+                                "border_color": "border_color",
+                                "border_size": "border_size",
                                 "content": "Hello {{data.name}}.",
                                 "elements": [
                                     {
@@ -1516,7 +1513,6 @@ class TestAsyncTemplates:
                                 ],
                                 "font_size": "font_size",
                                 "format": "markdown",
-                                "italic": "italic",
                                 "line_height": "line_height",
                                 "locales": {
                                     "foo": {
@@ -1528,9 +1524,8 @@ class TestAsyncTemplates:
                                         "title": "title",
                                     }
                                 },
-                                "strikethrough": "strikethrough",
+                                "padding": "padding",
                                 "text_style": "text",
-                                "underline": "underline",
                                 "type": "text",
                             },
                         ],
@@ -1753,8 +1748,9 @@ class TestAsyncTemplates:
                             "loop": "loop",
                             "ref": "ref",
                             "align": "left",
-                            "bold": "bold",
-                            "color": "color",
+                            "background_color": "background_color",
+                            "border_color": "border_color",
+                            "border_size": "border_size",
                             "content": "content",
                             "elements": [
                                 {
@@ -1776,7 +1772,6 @@ class TestAsyncTemplates:
                             ],
                             "font_size": "font_size",
                             "format": "markdown",
-                            "italic": "italic",
                             "line_height": "line_height",
                             "locales": {
                                 "foo": {
@@ -1788,9 +1783,8 @@ class TestAsyncTemplates:
                                     "title": "title",
                                 }
                             },
-                            "strikethrough": "strikethrough",
+                            "padding": "padding",
                             "text_style": "text",
-                            "underline": "underline",
                             "type": "text",
                         }
                     ],

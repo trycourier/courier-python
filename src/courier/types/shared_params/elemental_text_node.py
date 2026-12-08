@@ -19,11 +19,14 @@ class ElementalTextNode(ElementalBaseNode, total=False):
     align: Literal["left", "center", "right"]
     """Text alignment."""
 
-    bold: Optional[str]
-    """Apply bold to the text"""
+    background_color: Optional[str]
+    """A background color for the text block. Any valid CSS color value."""
 
-    color: Optional[str]
-    """Specifies the color of text. Can be any valid css color value"""
+    border_color: Optional[str]
+    """A border color for the text block. Any valid CSS color value."""
+
+    border_size: Optional[str]
+    """The border width for the text block, e.g. `1px`."""
 
     content: str
     """The text content displayed in the notification.
@@ -46,9 +49,6 @@ class ElementalTextNode(ElementalBaseNode, total=False):
 
     format: Optional[Literal["markdown"]]
 
-    italic: Optional[str]
-    """Apply italics to the text"""
-
     line_height: Optional[str]
     """CSS line height for this text block, as a px value or a unitless multiplier,
     e.g.
@@ -64,11 +64,8 @@ class ElementalTextNode(ElementalBaseNode, total=False):
     for more details.
     """
 
-    strikethrough: Optional[str]
-    """Apply a strike through the text"""
+    padding: Optional[str]
+    """CSS padding for the text block, e.g. `8px 16px`."""
 
     text_style: Optional[TextStyle]
     """Allows the text to be rendered as a heading level."""
-
-    underline: Optional[str]
-    """Apply an underline to the text"""

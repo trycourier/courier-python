@@ -143,7 +143,7 @@ class TestTenants:
     def test_method_list_with_all_params(self, client: Courier) -> None:
         tenant = client.tenants.list(
             cursor="cursor",
-            limit=0,
+            limit=1,
             parent_tenant_id="parent_tenant_id",
         )
         assert_matches_type(TenantListResponse, tenant, path=["response"])
@@ -392,7 +392,7 @@ class TestAsyncTenants:
     async def test_method_list_with_all_params(self, async_client: AsyncCourier) -> None:
         tenant = await async_client.tenants.list(
             cursor="cursor",
-            limit=0,
+            limit=1,
             parent_tenant_id="parent_tenant_id",
         )
         assert_matches_type(TenantListResponse, tenant, path=["response"])
