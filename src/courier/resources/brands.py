@@ -191,6 +191,7 @@ class BrandsResource(SyncAPIResource):
         self,
         *,
         cursor: Optional[str] | Omit = omit,
+        limit: int | Omit = omit,
         # Use the following arguments if you need to pass additional parameters to the API that aren't available via kwargs.
         # The extra values given here take precedence over values defined on the client or passed to this method.
         extra_headers: Headers | None = None,
@@ -205,6 +206,9 @@ class BrandsResource(SyncAPIResource):
 
         Args:
           cursor: A unique identifier that allows for fetching the next set of brands.
+
+          limit: The number of brands to return per page. Defaults to 100, which is also the
+              maximum.
 
           extra_headers: Send extra headers
 
@@ -221,7 +225,13 @@ class BrandsResource(SyncAPIResource):
                 extra_query=extra_query,
                 extra_body=extra_body,
                 timeout=timeout,
-                query=maybe_transform({"cursor": cursor}, brand_list_params.BrandListParams),
+                query=maybe_transform(
+                    {
+                        "cursor": cursor,
+                        "limit": limit,
+                    },
+                    brand_list_params.BrandListParams,
+                ),
             ),
             cast_to=BrandListResponse,
         )
@@ -428,6 +438,7 @@ class AsyncBrandsResource(AsyncAPIResource):
         self,
         *,
         cursor: Optional[str] | Omit = omit,
+        limit: int | Omit = omit,
         # Use the following arguments if you need to pass additional parameters to the API that aren't available via kwargs.
         # The extra values given here take precedence over values defined on the client or passed to this method.
         extra_headers: Headers | None = None,
@@ -442,6 +453,9 @@ class AsyncBrandsResource(AsyncAPIResource):
 
         Args:
           cursor: A unique identifier that allows for fetching the next set of brands.
+
+          limit: The number of brands to return per page. Defaults to 100, which is also the
+              maximum.
 
           extra_headers: Send extra headers
 
@@ -458,7 +472,13 @@ class AsyncBrandsResource(AsyncAPIResource):
                 extra_query=extra_query,
                 extra_body=extra_body,
                 timeout=timeout,
-                query=await async_maybe_transform({"cursor": cursor}, brand_list_params.BrandListParams),
+                query=await async_maybe_transform(
+                    {
+                        "cursor": cursor,
+                        "limit": limit,
+                    },
+                    brand_list_params.BrandListParams,
+                ),
             ),
             cast_to=BrandListResponse,
         )

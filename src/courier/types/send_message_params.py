@@ -173,6 +173,11 @@ class Message(TypedDict, total=False):
     """Customize which channels/providers Courier may deliver the message through."""
 
     template: Optional[str]
+    """The template to send: a workspace template's id or alias.
+
+    To send a tenant's own version of a template, use `tenant/<template_id>` (the
+    word `tenant` is literal) and set the tenant in `context.tenant_id`.
+    """
 
     timeout: Optional[MessageTimeout]
 

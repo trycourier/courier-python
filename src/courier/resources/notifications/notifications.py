@@ -212,6 +212,7 @@ class NotificationsResource(SyncAPIResource):
         *,
         cursor: Optional[str] | Omit = omit,
         event_id: str | Omit = omit,
+        limit: int | Omit = omit,
         notes: Optional[bool] | Omit = omit,
         tags: str | Omit = omit,
         # Use the following arguments if you need to pass additional parameters to the API that aren't available via kwargs.
@@ -230,6 +231,9 @@ class NotificationsResource(SyncAPIResource):
           cursor: Opaque pagination cursor from a previous response. Omit for the first page.
 
           event_id: Filter to templates linked to this event map ID.
+
+          limit: The number of templates to return per page. Defaults to 25, with a maximum
+              of 100.
 
           notes: Include template notes in the response. Only applies to legacy templates.
 
@@ -256,6 +260,7 @@ class NotificationsResource(SyncAPIResource):
                     {
                         "cursor": cursor,
                         "event_id": event_id,
+                        "limit": limit,
                         "notes": notes,
                         "tags": tags,
                     },
@@ -911,6 +916,7 @@ class AsyncNotificationsResource(AsyncAPIResource):
         *,
         cursor: Optional[str] | Omit = omit,
         event_id: str | Omit = omit,
+        limit: int | Omit = omit,
         notes: Optional[bool] | Omit = omit,
         tags: str | Omit = omit,
         # Use the following arguments if you need to pass additional parameters to the API that aren't available via kwargs.
@@ -929,6 +935,9 @@ class AsyncNotificationsResource(AsyncAPIResource):
           cursor: Opaque pagination cursor from a previous response. Omit for the first page.
 
           event_id: Filter to templates linked to this event map ID.
+
+          limit: The number of templates to return per page. Defaults to 25, with a maximum
+              of 100.
 
           notes: Include template notes in the response. Only applies to legacy templates.
 
@@ -955,6 +964,7 @@ class AsyncNotificationsResource(AsyncAPIResource):
                     {
                         "cursor": cursor,
                         "event_id": event_id,
+                        "limit": limit,
                         "notes": notes,
                         "tags": tags,
                     },

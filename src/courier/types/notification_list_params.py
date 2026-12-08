@@ -15,6 +15,12 @@ class NotificationListParams(TypedDict, total=False):
     event_id: str
     """Filter to templates linked to this event map ID."""
 
+    limit: int
+    """The number of templates to return per page.
+
+    Defaults to 25, with a maximum of 100.
+    """
+
     notes: Optional[bool]
     """Include template notes in the response. Only applies to legacy templates."""
 
