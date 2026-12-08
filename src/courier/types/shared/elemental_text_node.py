@@ -14,7 +14,7 @@ __all__ = ["ElementalTextNode"]
 class ElementalTextNode(ElementalBaseNode):
     """Represents a body of text to be rendered inside of the notification."""
 
-    align: Optional[Literal["left", "center", "right"]] = None
+    align: Optional[Literal["left", "center", "right", "full"]] = None
     """Text alignment."""
 
     background_color: Optional[str] = None
