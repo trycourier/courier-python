@@ -1,5 +1,13 @@
 # Changelog
 
+## [10.5.2](https://github.com/trycourier/courier-python/compare/v10.5.1...v10.5.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **api:** accept full alignment on text elements ([#260](https://github.com/trycourier/courier-python/issues/260)) ([11872b9](https://github.com/trycourier/courier-python/commit/11872b9766f37c33cc69069adcb9d61488fbf98f))
+* **api:** match text element fields and list limits to what the API accepts ([#258](https://github.com/trycourier/courier-python/issues/258)) ([d7515c9](https://github.com/trycourier/courier-python/commit/d7515c90ee75b5e7bb6b0d7cc9a4da7591f78003))
+
 ## [10.5.1](https://github.com/trycourier/courier-python/compare/v10.5.0...v10.5.1) (2026-12-07)
 
 
