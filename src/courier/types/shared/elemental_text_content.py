@@ -18,6 +18,12 @@ class ElementalTextContent(BaseModel):
     alt_text: Optional[str] = None
     """Alternate text for an `img`."""
 
+    background_color: Optional[str] = None
+    """CSS background color behind the run's text, such as `#FFF59D`.
+
+    Use a hex, `rgb()`, `hsl()`, or named color. Applies to email.
+    """
+
     bold: Optional[bool] = None
 
     color: Optional[str] = None
