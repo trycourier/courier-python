@@ -350,6 +350,7 @@ class TestBroadcasts:
                             {
                                 "type": "string",
                                 "alt_text": "alt_text",
+                                "background_color": "background_color",
                                 "bold": True,
                                 "color": "color",
                                 "content": "content",
@@ -935,6 +936,7 @@ class TestAsyncBroadcasts:
                             {
                                 "type": "string",
                                 "alt_text": "alt_text",
+                                "background_color": "background_color",
                                 "bold": True,
                                 "color": "color",
                                 "content": "content",
