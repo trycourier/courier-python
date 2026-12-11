@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.6.1](https://github.com/trycourier/courier-python/compare/v10.6.0...v10.6.1) (2026-12-11)
+
+
+### Documentation
+
+* **api:** describe Handlebars variables by content scope on Elemental fields ([#263](https://github.com/trycourier/courier-python/issues/263)) ([a57efac](https://github.com/trycourier/courier-python/commit/a57efac96dea8e621c0c93790d9bc97c3e7f8932))
+
 ## [10.6.0](https://github.com/trycourier/courier-python/compare/v10.5.2...v10.6.0) (2026-12-10)
 
 
