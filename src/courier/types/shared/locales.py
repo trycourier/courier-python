@@ -11,7 +11,7 @@ __all__ = ["Locales", "LocalesItem"]
 class LocalesItem(BaseModel):
     """One element's content for one locale.
 
-    Set the fields of the element being localized: `content` for text, quote and html, `title` for meta, `href` and `src` for action and image, and `elements` or `raw` for channel, list and list-item.
+    Set the fields of the element being localized: `content` for text, quote and html, `title` for meta, `href` and `src` for action and image, and `elements` or `raw` for channel, list and list-item. Handlebars in these overrides resolves the same way as in the underlying field, following the content's `scope`.
     """
 
     content: Optional[str] = None
