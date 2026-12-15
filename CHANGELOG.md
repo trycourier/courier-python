@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.6.2](https://github.com/trycourier/courier-python/compare/v10.6.1...v10.6.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **api:** document the 409 when another save changed the draft [C-23367] ([#265](https://github.com/trycourier/courier-python/issues/265)) ([d45367b](https://github.com/trycourier/courier-python/commit/d45367bdbaca9368485e8ec98300ecbb8cd0ac45))
+
 ## [10.6.1](https://github.com/trycourier/courier-python/compare/v10.6.0...v10.6.1) (2026-12-11)
 
 
