@@ -1,5 +1,13 @@
 # Changelog
 
+## [10.6.3](https://github.com/trycourier/courier-python/compare/v10.6.2...v10.6.3) (2026-12-18)
+
+
+### Documentation
+
+* **api:** list GPT-6.3 Astra in JourneyAINode model ids [C-23640] ([#267](https://github.com/trycourier/courier-python/issues/267)) ([0da8c9f](https://github.com/trycourier/courier-python/commit/0da8c9ff9fc1f34d63b147542bff38d635ee503f))
+* **readme:** require Python 3.9+, not 3.8+ ([#269](https://github.com/trycourier/courier-python/issues/269)) ([72da5a8](https://github.com/trycourier/courier-python/commit/72da5a80b941386110d6b226dd2c9037d40cbfa6))
+
 ## [10.6.2](https://github.com/trycourier/courier-python/compare/v10.6.1...v10.6.2) (2026-12-15)
 
 
