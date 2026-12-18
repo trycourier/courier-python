@@ -8,7 +8,7 @@ The Courier Python SDK provides typed access to the Courier REST API from Python
 pip install trycourier
 ```
 
-Requires Python 3.8+.
+Requires Python 3.9+.
 
 ## Quick Start
 
