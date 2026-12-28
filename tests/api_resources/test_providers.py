@@ -33,9 +33,9 @@ class TestProviders:
     def test_method_create_with_all_params(self, client: Courier) -> None:
         provider = client.providers.create(
             provider="sendgrid",
-            alias="alias",
+            alias="sendgrid-marketing",
             settings={"api_key": "bar"},
-            title="Production SendGrid",
+            title="title",
             idempotency_key="order-ORD-456-user-123",
             x_idempotency_expiration="604800",
         )
@@ -124,9 +124,9 @@ class TestProviders:
         provider = client.providers.update(
             id="id",
             provider="sendgrid",
-            alias="alias",
+            alias="sendgrid-marketing",
             settings={"api_key": "bar"},
-            title="Production SendGrid",
+            title="title",
         )
         assert_matches_type(Provider, provider, path=["response"])
 
@@ -253,7 +253,7 @@ class TestProviders:
             patch=[
                 {
                     "op": "replace",
-                    "path": "/title",
+                    "path": "/alias",
                 },
                 {
                     "op": "replace",
@@ -271,7 +271,7 @@ class TestProviders:
             patch=[
                 {
                     "op": "replace",
-                    "path": "/title",
+                    "path": "/alias",
                 },
                 {
                     "op": "replace",
@@ -293,7 +293,7 @@ class TestProviders:
             patch=[
                 {
                     "op": "replace",
-                    "path": "/title",
+                    "path": "/alias",
                 },
                 {
                     "op": "replace",
@@ -318,7 +318,7 @@ class TestProviders:
                 patch=[
                     {
                         "op": "replace",
-                        "path": "/title",
+                        "path": "/alias",
                     },
                     {
                         "op": "replace",
@@ -346,9 +346,9 @@ class TestAsyncProviders:
     async def test_method_create_with_all_params(self, async_client: AsyncCourier) -> None:
         provider = await async_client.providers.create(
             provider="sendgrid",
-            alias="alias",
+            alias="sendgrid-marketing",
             settings={"api_key": "bar"},
-            title="Production SendGrid",
+            title="title",
             idempotency_key="order-ORD-456-user-123",
             x_idempotency_expiration="604800",
         )
@@ -437,9 +437,9 @@ class TestAsyncProviders:
         provider = await async_client.providers.update(
             id="id",
             provider="sendgrid",
-            alias="alias",
+            alias="sendgrid-marketing",
             settings={"api_key": "bar"},
-            title="Production SendGrid",
+            title="title",
         )
         assert_matches_type(Provider, provider, path=["response"])
 
@@ -566,7 +566,7 @@ class TestAsyncProviders:
             patch=[
                 {
                     "op": "replace",
-                    "path": "/title",
+                    "path": "/alias",
                 },
                 {
                     "op": "replace",
@@ -584,7 +584,7 @@ class TestAsyncProviders:
             patch=[
                 {
                     "op": "replace",
-                    "path": "/title",
+                    "path": "/alias",
                 },
                 {
                     "op": "replace",
@@ -606,7 +606,7 @@ class TestAsyncProviders:
             patch=[
                 {
                     "op": "replace",
-                    "path": "/title",
+                    "path": "/alias",
                 },
                 {
                     "op": "replace",
@@ -631,7 +631,7 @@ class TestAsyncProviders:
                 patch=[
                     {
                         "op": "replace",
-                        "path": "/title",
+                        "path": "/alias",
                     },
                     {
                         "op": "replace",
