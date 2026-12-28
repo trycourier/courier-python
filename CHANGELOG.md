@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.6.4](https://github.com/trycourier/courier-python/compare/v10.6.3...v10.6.4) (2026-12-28)
+
+
+### Documentation
+
+* **api:** remove the provider title from the API reference ([#270](https://github.com/trycourier/courier-python/issues/270)) ([a85a504](https://github.com/trycourier/courier-python/commit/a85a504603cd3bac4e61cd650b3619da09eff174))
+
 ## [10.6.3](https://github.com/trycourier/courier-python/compare/v10.6.2...v10.6.3) (2026-12-18)
 
 
